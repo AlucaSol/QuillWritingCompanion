@@ -143,5 +143,3 @@ Click Quill to see a short thought matching his current animation, without chang
 After at least one day away, Quill can greet you once on the home scene. The highest applicable absence threshold is used; first launches and legacy saves without a previous timestamp show no greeting. Welcome messages wait for modal dialogs and other scenes, and work while pinned. Last-seen UTC updates with normal saves and exit.
 
 The 72 editable responses live in `Dialogue/` and are included by the existing artwork import tasks. Both letter and dialogue catalogues are embedded in the standalone executable; normal launches never run an importer or scan source folders. See [Dialogue/README.md](Dialogue/README.md) and [PERSONALITY_IMPLEMENTATION.md](PERSONALITY_IMPLEMENTATION.md).
-#   Q u i l l W r i t i n g C o m p a n i o n  
- 
