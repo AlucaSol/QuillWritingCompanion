@@ -1,5 +1,5 @@
 # User friendly Quill page found here:
-[https://aluca.neocities.org/proj/quill.html](Quill Homepage)
+https://aluca.neocities.org/proj/quill.html
 
 # Technical documentation — Phase 3A
 
