@@ -1,0 +1,34 @@
+<UserControl x:Class="TyperMan.Views.HomeView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:services="clr-namespace:TyperMan.Services">
+    <Grid Margin="22,0,22,10">
+        <Grid.RowDefinitions><RowDefinition Height="*" /><RowDefinition Height="44" /><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /></Grid.RowDefinitions>
+        <!-- Shared scene rectangle/anchor for every state; no per-frame layout or visible-bounds centering.
+             Future furniture image layers belong before/after this image, beneath Sparkles. -->
+        <Image x:Name="Character" Width="{x:Static services:CharacterRendering.DisplaySize}" Height="{x:Static services:CharacterRendering.DisplaySize}"
+               HorizontalAlignment="Center" VerticalAlignment="Bottom" Margin="0,0,0,12" Stretch="Uniform" StretchDirection="Both"
+               RenderTransformOrigin="0.5,0.5" RenderOptions.BitmapScalingMode="HighQuality" AutomationProperties.Name="Mushroom writer at a desk" />
+        <Canvas x:Name="Sparkles" IsHitTestVisible="False" ClipToBounds="True"/>
+        <Border Grid.Row="3" Background="#F3EEDD" BorderBrush="#443C37" BorderThickness="1" CornerRadius="4" Padding="2" Margin="13,0">
+            <Border.Style><Style TargetType="Border"><Style.Triggers><DataTrigger Binding="{Binding HasActiveManuscript}" Value="False"><Setter Property="Visibility" Value="Collapsed"/></DataTrigger></Style.Triggers></Style></Border.Style>
+            <ProgressBar Value="{Binding ProgressValue, Mode=OneWay}" Maximum="{Binding Goal}" Minimum="0" Height="7" BorderThickness="0" Foreground="{StaticResource Moss}" Background="#DFDCCF" IsHitTestVisible="False">
+                <ProgressBar.Template><ControlTemplate TargetType="ProgressBar">
+                    <Grid ClipToBounds="True"><Border x:Name="PART_Track" Background="{TemplateBinding Background}" CornerRadius="2" />
+                        <Border x:Name="PART_Indicator" Background="{TemplateBinding Foreground}" HorizontalAlignment="Left" CornerRadius="2" />
+                    </Grid>
+                </ControlTemplate></ProgressBar.Template>
+            </ProgressBar>
+        </Border>
+        <Border Grid.Row="2" Background="#F3EEDD" CornerRadius="4" HorizontalAlignment="Center" Padding="9,3" Margin="0,0,0,5">
+            <TextBlock Text="{Binding ProgressText}" FontFamily="Segoe UI" FontSize="12" FontWeight="SemiBold" Foreground="{StaticResource Ink}" />
+        </Border>
+        <Canvas x:Name="SpeechLayer" Grid.RowSpan="4" IsHitTestVisible="False" ClipToBounds="True" Panel.ZIndex="10">
+            <StackPanel x:Name="SpeechBubble" Width="260" Visibility="Collapsed" IsHitTestVisible="False">
+                <Border Background="#F3E8CC" BorderBrush="#958C7A" BorderThickness="1" CornerRadius="9" Padding="8,5">
+                    <TextBlock x:Name="SpeechText" FontFamily="Segoe UI" FontSize="11.5" LineHeight="14" LineStackingStrategy="BlockLineHeight" TextWrapping="Wrap" TextAlignment="Center" Foreground="#443C37" MaxHeight="42" TextTrimming="CharacterEllipsis"/>
+                </Border>
+                <Path Data="M 0,0 L 6,6 12,0" Fill="#F3E8CC" Stroke="#958C7A" StrokeThickness="1" Width="12" Height="6" HorizontalAlignment="Center" Margin="0,-1,0,0"/>
+            </StackPanel>
+        </Canvas>
+    </Grid>
+</UserControl>

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "animation": "Typing",
+  "sourceFile": "sheet.png",
+  "required": true,
+  "grid": {
+    "columns": 2,
+    "rows": 2,
+    "marginLeft": 0,
+    "marginTop": 0,
+    "marginRight": 0,
+    "marginBottom": 0,
+    "spacingX": 0,
+    "spacingY": 0,
+    "offsetX": 0,
+    "offsetY": 0
+  },
+  "outputFrameSize": 256,
+  "frameDurationMs": 125,
+  "loopMode": "Loop",
+  "frameOrder": [
+    1,
+    2
+  ],
+  "alignment": {
+    "offsetX": 0,
+    "offsetY": 0
+  },
+  "frameOverrides": []
+}

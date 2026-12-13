@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "animations": {
+    "Typing": {
+      "frameSize": 256,
+      "loopMode": "Loop",
+      "frames": [
+        {
+          "resource": "Character/Typing/frame_001.png",
+          "durationMs": 125
+        },
+        {
+          "resource": "Character/Typing/frame_002.png",
+          "durationMs": 125
+        }
+      ]
+    },
+    "Celebration": {
+      "frameSize": 256,
+      "loopMode": "Once",
+      "frames": [
+        {
+          "resource": "Character/Celebration/frame_001.png",
+          "durationMs": 125
+        },
+        {
+          "resource": "Character/Celebration/frame_002.png",
+          "durationMs": 125
+        },
+        {
+          "resource": "Character/Celebration/frame_003.png",
+          "durationMs": 125
+        },
+        {
+          "resource": "Character/Celebration/frame_004.png",
+          "durationMs": 125
+        }
+      ]
+    },
+    "Idle": {
+      "frameSize": 256,
+      "loopMode": "Loop",
+      "frames": [
+        {
+          "resource": "Character/Idle/frame_001.png",
+          "durationMs": 250
+        },
+        {
+          "resource": "Character/Idle/frame_002.png",
+          "durationMs": 250
+        },
+        {
+          "resource": "Character/Idle/frame_003.png",
+          "durationMs": 250
+        },
+        {
+          "resource": "Character/Idle/frame_004.png",
+          "durationMs": 250
+        }
+      ]
+    },
+    "Resting": {
+      "frameSize": 256,
+      "loopMode": "Loop",
+      "frames": [
+        {
+          "resource": "Character/Resting/frame_001.png",
+          "durationMs": 350
+        },
+        {
+          "resource": "Character/Resting/frame_002.png",
+          "durationMs": 350
+        },
+        {
+          "resource": "Character/Resting/frame_003.png",
+          "durationMs": 350
+        },
+        {
+          "resource": "Character/Resting/frame_004.png",
+          "durationMs": 350
+        }
+      ]
+    },
+    "SleepingTyping": {
+      "frameSize": 256,
+      "loopMode": "Loop",
+      "frames": [
+        {
+          "resource": "Character/SleepingTyping/frame_001.png",
+          "durationMs": 200
+        },
+        {
+          "resource": "Character/SleepingTyping/frame_002.png",
+          "durationMs": 200
+        },
+        {
+          "resource": "Character/SleepingTyping/frame_003.png",
+          "durationMs": 200
+        },
+        {
+          "resource": "Character/SleepingTyping/frame_004.png",
+          "durationMs": 200
+        }
+      ]
+    },
+    "Sleeping": {
+      "frameSize": 256,
+      "loopMode": "Loop",
+      "frames": [
+        {
+          "resource": "Character/Sleeping/frame_001.png",
+          "durationMs": 500
+        },
+        {
+          "resource": "Character/Sleeping/frame_002.png",
+          "durationMs": 500
+        },
+        {
+          "resource": "Character/Sleeping/frame_003.png",
+          "durationMs": 500
+        },
+        {
+          "resource": "Character/Sleeping/frame_004.png",
+          "durationMs": 500
+        }
+      ]
+    },
+    "SpeedTyping": {
+      "frameSize": 256,
+      "loopMode": "Loop",
+      "frames": [
+        {
+          "resource": "Character/SpeedTyping/frame_001.png",
+          "durationMs": 83
+        },
+        {
+          "resource": "Character/SpeedTyping/frame_002.png",
+          "durationMs": 83
+        },
+        {
+          "resource": "Character/SpeedTyping/frame_003.png",
+          "durationMs": 83
+        },
+        {
+          "resource": "Character/SpeedTyping/frame_004.png",
+          "durationMs": 83
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,39 @@
+<UserControl x:Class="TyperMan.Views.LibraryView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <UserControl.Resources>
+        <DataTemplate x:Key="PublishedTooltip">
+            <StackPanel MaxWidth="230">
+                <TextBlock Text="{Binding TooltipTitle}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                <TextBlock Text="{Binding Genre}" Margin="0,3,0,4"/>
+                <TextBlock Text="{Binding PublishedWordCountLabel}"/>
+            </StackPanel>
+        </DataTemplate>
+        <DataTemplate x:Key="ManuscriptTooltip">
+            <StackPanel MaxWidth="230">
+                <TextBlock Text="{Binding TooltipTitle}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                <TextBlock Text="{Binding Genre}" Margin="0,3,0,4"/>
+                <TextBlock Text="{Binding CompletionLabel}"/>
+                <TextBlock Text="{Binding ProgressLabel}" Margin="0,4,0,0">
+                    <TextBlock.Style><Style TargetType="TextBlock"><Setter Property="Visibility" Value="Collapsed"/>
+                        <Style.Triggers><DataTrigger Binding="{Binding Status}" Value="WorkInProgress"><Setter Property="Visibility" Value="Visible"/></DataTrigger></Style.Triggers>
+                    </Style></TextBlock.Style>
+                </TextBlock>
+                <TextBlock Text="{Binding PublicationLabel}">
+                    <TextBlock.Style><Style TargetType="TextBlock"><Setter Property="Visibility" Value="Collapsed"/>
+                        <Style.Triggers><DataTrigger Binding="{Binding Status}" Value="Published"><Setter Property="Visibility" Value="Visible"/></DataTrigger></Style.Triggers>
+                    </Style></TextBlock.Style>
+                </TextBlock>
+            </StackPanel>
+        </DataTemplate>
+    </UserControl.Resources>
+    <Grid Margin="22,10,22,12">
+        <Viewbox x:Name="SceneScale" Stretch="Uniform" StretchDirection="Both" Margin="0,0,0,40" UseLayoutRounding="False">
+            <Canvas x:Name="Scene" UseLayoutRounding="False" RenderOptions.BitmapScalingMode="HighQuality">
+                <Image x:Name="Bookshelf" Stretch="Uniform" IsHitTestVisible="False"/>
+                <Canvas x:Name="Contents"/>
+                <Canvas x:Name="Guides" IsHitTestVisible="False"/>
+            </Canvas>
+        </Viewbox>
+        
+    </Grid>
+</UserControl>

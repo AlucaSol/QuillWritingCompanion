@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "TyperMan: Debug",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "TyperMan: Build",
+      "program": "${workspaceFolder}/src/TyperMan/bin/Debug/net10.0-windows/TyperMan.dll",
+      "cwd": "${workspaceFolder}",
+      "console": "internalConsole",
+      "stopAtEntry": false
+    }
+  ]
+}

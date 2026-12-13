@@ -1,0 +1,49 @@
+<UserControl x:Class="TyperMan.Views.AchievementsView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:core="clr-namespace:TyperMan.Core;assembly=TyperMan.Core">
+ <UserControl.Resources>
+  <Style x:Key="Body" TargetType="TextBlock">
+   <Setter Property="Foreground" Value="#493322"/><Setter Property="FontFamily" Value="Segoe UI"/>
+   <Setter Property="FontSize" Value="{x:Static core:AchievementsLayoutConfig.BodyFontSize}"/>
+   <Setter Property="TextWrapping" Value="Wrap"/>
+  </Style>
+  <Style TargetType="TextBlock" BasedOn="{StaticResource Body}"/>
+  <Style x:Key="Header" TargetType="TextBlock" BasedOn="{StaticResource {x:Type TextBlock}}">
+   <Setter Property="FontSize" Value="{x:Static core:AchievementsLayoutConfig.HeaderFontSize}"/><Setter Property="FontWeight" Value="SemiBold"/>
+  </Style>
+ </UserControl.Resources>
+ <Grid Margin="12,8,12,8">
+  <Viewbox Stretch="Uniform" Margin="0,0,0,40" UseLayoutRounding="False">
+   <Canvas Width="{x:Static core:AchievementsLayoutConfig.ReferenceSize}" Height="{x:Static core:AchievementsLayoutConfig.ReferenceSize}" UseLayoutRounding="False">
+    <Image x:Name="Book" Width="{x:Static core:AchievementsLayoutConfig.ReferenceSize}" Height="{x:Static core:AchievementsLayoutConfig.ReferenceSize}"
+     Stretch="Uniform" RenderOptions.BitmapScalingMode="HighQuality" IsHitTestVisible="False"/>
+    <ScrollViewer x:Name="LeftPage" Canvas.Left="{x:Static core:AchievementsLayoutConfig.LeftX}" Canvas.Top="{x:Static core:AchievementsLayoutConfig.PageY}"
+     Width="{x:Static core:AchievementsLayoutConfig.PageWidth}" Height="{x:Static core:AchievementsLayoutConfig.PageHeight}"
+     VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Background="Transparent" ClipToBounds="True" PanningMode="VerticalOnly">
+     <StackPanel>
+      <Border Height="{x:Static core:AchievementsLayoutConfig.TopInset}"/>
+      <TextBlock x:Name="StartDate" Text="{Binding DateStartedText}"/>
+      <TextBlock Text="Total Words :" Style="{StaticResource Header}" Margin="0,55,0,12"/>
+      <TextBlock x:Name="LifetimeWords" Text="{Binding LifetimeWordsText}" Style="{StaticResource Header}"/>
+      <TextBlock Text="Letters Received :" Style="{StaticResource Header}" Margin="0,55,0,12"/>
+      <TextBlock x:Name="LifetimeLetters" Style="{StaticResource Header}" Margin="0,55,0,0"><Run Text="{Binding LifetimeLettersText, Mode=OneWay}" FontWeight="Normal"/></TextBlock>
+     </StackPanel>
+    </ScrollViewer>
+    <Grid Canvas.Left="{x:Static core:AchievementsLayoutConfig.RightX}" Canvas.Top="{x:Static core:AchievementsLayoutConfig.PageY}"
+     Width="{x:Static core:AchievementsLayoutConfig.PageWidth}" Height="{x:Static core:AchievementsLayoutConfig.PageHeight}" ClipToBounds="True">
+     <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+     <StackPanel><Border Height="{x:Static core:AchievementsLayoutConfig.TopInset}"/><TextBlock Text="Published Books" Style="{StaticResource Header}" Margin="0,0,0,24"/></StackPanel>
+     <ScrollViewer x:Name="RightPage" Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Background="Transparent" ClipToBounds="True" PanningMode="VerticalOnly">
+      <ItemsControl x:Name="PublishedTitles" ItemsSource="{Binding PublishedBooks}">
+       <ItemsControl.ItemTemplate><DataTemplate>
+        <Grid Margin="0,0,0,24"><Grid.ColumnDefinitions><ColumnDefinition Width="40"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+         <TextBlock Text="&#x2022;" Style="{StaticResource Body}"/><TextBlock Grid.Column="1" Text="{Binding Title}" Style="{StaticResource Body}"/>
+        </Grid>
+       </DataTemplate></ItemsControl.ItemTemplate>
+      </ItemsControl>
+     </ScrollViewer>
+    </Grid>
+   </Canvas>
+  </Viewbox>
+  
+ </Grid>
+</UserControl>

@@ -1,0 +1,41 @@
+<Window Icon="/TyperMan;component/Assets/Icons/Quill.ico" x:Class="TyperMan.Views.SettingsWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:local="clr-namespace:TyperMan"
+        Title="TyperMan settings" Width="{x:Static local:WidgetDimensions.CogSize}" Height="40"
+        WindowStyle="None" AllowsTransparency="True" Background="Transparent" ResizeMode="NoResize"
+        ShowInTaskbar="False" ShowActivated="False" WindowStartupLocation="Manual" UseLayoutRounding="True">
+    <Grid>
+        <Button x:Name="Back" Command="{Binding HomeCommand}" VerticalAlignment="Center"><Button.Style><Style TargetType="Button" BasedOn="{StaticResource BackButton}"><Style.Triggers><DataTrigger Binding="{Binding IsHome}" Value="True"><Setter Property="Visibility" Value="Collapsed"/></DataTrigger></Style.Triggers></Style></Button.Style></Button>
+        <ToggleButton Width="30" Height="30" HorizontalAlignment="Right" VerticalAlignment="Center" x:Name="Cog" Focusable="False" ClickMode="Press" PreviewMouseLeftButtonDown="CogPressed" IsChecked="{Binding IsOpen, ElementName=SettingsPopup, Mode=TwoWay}"
+                      AutomationProperties.Name="TyperMan settings" ToolTip="TyperMan settings" Foreground="{StaticResource Ink}">
+            <ToggleButton.Template><ControlTemplate TargetType="ToggleButton">
+                <Border x:Name="CogBackground" Background="#F3EEDD" BorderBrush="#9A9382" BorderThickness="1" CornerRadius="8">
+                    <TextBlock Text="&#xE713;" FontFamily="Segoe MDL2 Assets" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                </Border>
+                <ControlTemplate.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter TargetName="CogBackground" Property="Background" Value="#DEDCCB" /></Trigger></ControlTemplate.Triggers>
+            </ControlTemplate></ToggleButton.Template>
+        </ToggleButton>
+        <Popup x:Name="SettingsPopup" PlacementTarget="{Binding ElementName=Cog}" Placement="Custom" AllowsTransparency="True" StaysOpen="False" Opened="MenuOpened" Closed="MenuClosed" PopupAnimation="None" Focusable="False">
+            <Border x:Name="MenuSurface" Width="204" Background="{StaticResource Paper}" BorderBrush="#958C7A" BorderThickness="1" CornerRadius="6" Padding="5">
+                <ScrollViewer x:Name="MenuScroll" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" MaxHeight="350" Focusable="False">
+                    <StackPanel>
+                        <TextBlock Text="Settings" FontSize="10" FontWeight="SemiBold" Foreground="#807565" Margin="9,4,9,5" />
+                        <CheckBox Content="Always on top" IsChecked="{Binding AlwaysOnTop}" Style="{StaticResource MenuCheck}" />
+                        <CheckBox Content="Pin" IsChecked="{Binding IsPinned}" Style="{StaticResource MenuCheck}" ToolTip="Pin makes the scene click-through. The cog stays available." />
+                        <Separator Margin="6,3" />
+                        <Button Content="{Binding LettersMenuText}" Command="{Binding LettersCommand}" Style="{StaticResource MenuButton}" />
+                        <Button Content="{Binding LibraryMenuText}" Command="{Binding ToggleLibraryCommand}" Style="{StaticResource MenuButton}" />
+                        <Button x:Name="Achievements" Content="{Binding AchievementsMenuText}" Command="{Binding AchievementsCommand}" Style="{StaticResource MenuButton}" />
+                        <Separator Margin="6,3" />
+                        <Button Content="{Binding TrackingMenuText}" Command="{Binding ToggleTrackingCommand}" Style="{StaticResource MenuButton}" />
+                        <Button Content="Exit" Command="{Binding ExitCommand}" Style="{StaticResource MenuButton}" />
+                        <Separator Margin="6,3" />
+                        <Button Content="Wipe all saved data" Command="{Binding WipeCommand}" Style="{StaticResource MenuButton}"/>
+                        <Button Command="{Binding PatchNotesCommand}" Style="{StaticResource MenuButton}" HorizontalContentAlignment="Left" Padding="9,5">
+                            <TextBlock Text="v1.2.0" TextWrapping="Wrap" FontSize="9" Foreground="#756C5C" TextDecorations="Underline"/>
+                        </Button>
+                    </StackPanel>
+                </ScrollViewer>
+            </Border>
+        </Popup>
+    </Grid>
+</Window>

@@ -1,0 +1,42 @@
+{
+    "unusualProbability": 0.1,
+    "fanMailIntervalHours":  18,
+    "maximumFanMailLetters":  3,
+    "genres":  {
+                   "Fantasy":  {
+                                   "MedievalCorrespondent":  1,
+                                   "MysticalEnthusiast":  1,
+                                   "WhimsicalStoryteller":  1
+                               },
+                   "ScienceFiction":  {
+                                          "EccentricScientist":  1,
+                                          "FuturisticSlang":  1,
+                                          "RoboticCorrespondent":  1
+                                      },
+                   "Romance":  {
+                                   "HopelessRomantic":  1,
+                                   "SentimentalReader":  1,
+                                   "CharmingAdmirer":  1
+                               },
+                   "Drama":  {
+                                 "PhilosophicalReader":  1,
+                                 "TheatricalEnthusiast":  1,
+                                 "EmotionalCorrespondent":  1
+                             },
+                   "Mystery":  {
+                                   "AmateurDetective":  1,
+                                   "CrypticCorrespondent":  1,
+                                   "AnalyticalReader":  1
+                               },
+                   "Poetry":  {
+                                  "ArchaicEnglish":  1,
+                                  "RhymingVerse":  1,
+                                  "LiteraryProse":  1
+                              },
+                   "Adventure":  {
+                                     "RuggedExplorer":  1,
+                                     "ExcitableAdventurer":  1,
+                                     "TravellingStoryteller":  1
+                                 }
+               }
+}

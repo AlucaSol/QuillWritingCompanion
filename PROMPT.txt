@@ -1,0 +1,711 @@
+# TyperMan — Correspondence Improvements and Character Personality
+
+Extend the existing TyperMan application with the following features and corrections.
+
+The application is now functionally complete, so these additions should be lightweight enhancements to the existing systems rather than major architectural changes.
+
+Preserve all existing gameplay, artwork, animation behaviour, saved data, privacy protections and window functionality unless explicitly stated otherwise.
+
+## 1. Correct mailbox capacity
+
+Currently, the maximum capacity of three fan mail letters includes both unread and read letters.
+
+Change this behaviour.
+
+- Only unread fan mail should count towards the maximum capacity of three.
+- Read/greyed-out letters should no longer count towards the capacity.
+- Reading a fan mail letter should immediately free one space for future correspondence.
+- Preserve the existing 12-hour expiry period for read letters.
+- Unread letters must never expire.
+- Editorial acceptance letters must remain exempt from mailbox capacity restrictions.
+
+When reading a letter frees capacity in a previously full mailbox, begin a fresh 18-hour correspondence waiting period.
+
+Do not immediately deliver a backlog of previously blocked letters.
+
+If a correspondence timer is already running, reading another letter should not restart that timer.
+
+The mailbox may therefore contain more than three total letters, provided no more than three ordinary/unusual unread fan letters are present.
+
+## 2. Correct mailbox artwork state
+
+Separate the mailbox's visual state from its total retained letter count.
+
+The mailbox should use the open-door, raised-flag artwork only when at least one unread letter exists.
+
+This applies to every letter type, including:
+
+- FanMail
+- EditorialAcceptance
+- Unusual
+
+If all retained letters have been read, display the closed-door, lowered-flag mailbox artwork.
+
+Update the artwork immediately when:
+
+- A new letter arrives.
+- A letter is read.
+- A letter expires.
+- Saved correspondence is loaded.
+- Gameplay data is reset.
+
+Do not use the total retained letter count to determine the mailbox's visual state.
+
+## 3. Correct closed mailbox interaction
+
+Clicking the mailbox should always open the inbox panel, regardless of which mailbox artwork is currently displayed.
+
+If any retained letters exist, display their subject lines.
+
+This includes read/greyed-out letters.
+
+The user must be able to reopen and reread previously read correspondence until it expires.
+
+Only display:
+
+"No mail today"
+
+when the mailbox contains absolutely no retained letters, whether read or unread.
+
+Preserve the existing inbox sorting:
+
+- Unread letters first, newest received first.
+- Read letters beneath unread letters.
+- Read subject lines displayed in grey.
+
+Reopening a previously read letter must not restart its expiry timer.
+
+## 4. Introduce unusual correspondence
+
+Add a new letter type:
+
+`Unusual`
+
+Unusual letters are rare, humorous or eccentric pieces of correspondence that add personality to Quill's fictional literary world.
+
+They are purely decorative and should not trigger publication, writing progression or other gameplay rewards.
+
+Examples of unusual correspondence include:
+
+- A time traveller claiming Quill's books are still being read in 3026.
+- A woodland librarian complaining that Quill's books are never returned on time.
+- Another mushroom who has been inspired to become an author.
+- An invitation to join a mysterious literary society.
+- A reader who accidentally purchased Quill's book instead of a gardening manual but thoroughly enjoyed it.
+- A snail apologising for taking three months to finish reading.
+
+## 5. Unusual letter arrival rules
+
+Integrate unusual correspondence into the existing 18-hour fan mail arrival system.
+
+Do not introduce an independent high-frequency timer.
+
+At each eligible correspondence arrival:
+
+- 90% probability of ordinary fan mail.
+- 10% probability of unusual correspondence.
+
+Make these probabilities centrally configurable.
+
+An unusual letter replaces the ordinary fan mail that would otherwise have arrived during that arrival opportunity.
+
+It is not an additional letter.
+
+The following restrictions must apply:
+
+- A maximum of one unread unusual letter may exist at any time.
+- Unusual letters count towards the combined maximum of three unread fan/unusual letters.
+- Editorial acceptance letters remain exempt.
+- If an unread unusual letter already exists, generate ordinary fan mail instead.
+- Read unusual letters do not count towards the unusual-letter limit.
+- Preserve the existing 12-hour expiry period after reading.
+
+At least one published book must exist on the visible bookshelf before unusual correspondence can begin arriving.
+
+When processing overdue correspondence after an extended offline period, generate no more than one unusual letter during the entire catch-up operation.
+
+Never accumulate a large backlog of unusual correspondence.
+
+Use the existing persistent deadline scheduler and offline catch-up system.
+
+## 6. Unusual letter template structure
+
+Extend the existing LetterTemplates directory with the following structure:
+
+```text
+LetterTemplates/
+    Unusual/
+        TimeTraveller/
+        WoodlandLibrarian/
+        AspiringMushroomAuthor/
+        MysteriousLiterarySociety/
+        AccidentalReader/
+        SnailCorrespondent/
+```
+
+Within each correspondence category, create:
+
+```text
+Subjects/
+Greetings/
+Openings/
+MainParagraphs/
+Closings/
+SignOffs/
+Names/
+```
+
+Populate each component directory with six distinct UTF-8 .txt files:
+
+```text
+001.txt
+002.txt
+003.txt
+004.txt
+005.txt
+006.txt
+```
+
+This should produce 252 individual unusual correspondence text files.
+
+Create actual meaningful content for every file. Do not create empty files or placeholder text.
+
+Reuse the existing modular correspondence generation service.
+
+Select one unusual correspondence category before selecting its individual components.
+
+Do not mix paragraphs from unrelated categories.
+
+For example, a letter from a snail should consistently use snail-related correspondence components throughout the letter.
+
+Support the existing personalisation placeholders, including:
+
+- {BookTitle}
+- {Genre}
+- {WordCount}
+- {SenderName}
+- {TotalBooksPublished}
+
+When a letter references a published book, select an appropriate book currently displayed on the bookshelf.
+
+Keep letters relatively short, charming, eccentric and occasionally humorous.
+
+Persist the completed letter when it arrives, just like ordinary fan mail.
+
+Do not regenerate its contents when reopened.
+
+Incorporate the new templates into the existing offline resource import and standalone executable publishing workflow.
+
+## 7. Example unusual correspondence
+
+Use the following examples as inspiration when creating the modular text files.
+
+### Time traveller
+
+Dear Mr Bramblewick,
+
+I write to you from the year 3026, where your literary works remain remarkably popular.
+
+Unfortunately, I cannot reveal which of your books becomes your greatest masterpiece, as doing so would constitute a rather serious violation of temporal etiquette.
+
+Do keep writing. History depends upon it.
+
+Yours retrospectively,
+
+Professor Horatio Clockwell
+
+### Woodland librarian
+
+Dear Mr Bramblewick,
+
+I regret to inform you that your publications have become something of a nuisance to our library.
+
+Readers simply refuse to return them. Our waiting lists are growing considerably longer, and the hedgehog responsible for overdue notices is becoming quite exhausted.
+
+Naturally, we consider this a compliment.
+
+With administrative admiration,
+
+Agnes Fernsworth
+Woodland Public Library
+
+### Snail correspondent
+
+Dear Quill,
+
+I have finally finished reading your book.
+
+Please forgive the delay. It has taken me nearly three months to reach the final page, although I assure you that this reflects my travelling speed rather than your literary abilities.
+
+I shall begin another of your books immediately. Expect further correspondence sometime next season.
+
+Slowly but sincerely,
+
+Cedric Slowshell
+
+Create similarly varied content for all six correspondence categories.
+
+## 8. New feature — Quill's Thoughts
+
+Make Quill interactable through a lightweight speech bubble system.
+
+When the user clicks directly on Quill in the writing scene, he may respond with a short piece of dialogue.
+
+Display this dialogue inside a small speech bubble positioned above his mushroom cap.
+
+The speech bubble should:
+
+- Match the existing cosy storybook aesthetic.
+- Have a subtle parchment or cream background.
+- Use the existing interface colour palette.
+- Use readable text.
+- Have rounded corners and a small speech-bubble pointer.
+- Wrap longer text appropriately.
+- Remain within the existing application window.
+- Not resize or reposition the application window.
+- Not reposition the character, word-count panel or progress bar.
+- Fade out automatically after four seconds.
+
+Use a short, subtle opacity animation for the fade-out.
+
+Do not introduce new character sprites or modify existing animation artwork.
+
+The speech bubble is a separate UI overlay.
+
+## 9. Click interaction safeguards
+
+Quill's Thoughts must not interfere with existing window interaction.
+
+Requirements:
+
+- When click-through mode is enabled, clicking Quill must not trigger a speech bubble.
+- Preserve the existing ability to interact with the cog menu while click-through is enabled.
+- Dragging the application window must not trigger a speech bubble.
+- Distinguish an ordinary click from a window-drag gesture using the existing drag logic or an appropriate mouse movement threshold.
+- Trigger the response on a completed click, not immediately on mouse-down.
+- Do not consume mouse events unnecessarily.
+- Clicking the cog, word counter, progress bar or other controls must not trigger Quill's Thoughts.
+- Clicking Quill must not alter his current animation state.
+- Clicking a sleeping Quill must not wake him.
+- Clicking Quill must not affect keyboard tracking or word counts.
+
+Speech bubbles should not intercept mouse input.
+
+Set their hit-testing behaviour appropriately.
+
+## 10. Speech bubble cooldown
+
+Introduce a centrally configurable minimum interval between click-triggered responses.
+
+Default:
+
+- Response cooldown: 5 seconds.
+- Speech bubble visible duration: 4 seconds.
+- Fade-out duration: approximately 300 milliseconds.
+
+Quill should not respond to every rapid click.
+
+The first eligible click should produce a response.
+
+Further clicks during the cooldown should be ignored.
+
+Ignored clicks must not restart the cooldown or extend the currently displayed speech bubble.
+
+Allow only one speech bubble to exist at a time.
+
+Avoid overlapping speech bubbles or queued responses.
+
+## 11. Animation-dependent dialogue
+
+Select Quill's response according to his current animation state at the time of the click.
+
+Support all existing animation states:
+
+- Idle
+- Typing
+- SpeedTyping
+- Sleeping
+- SleepingTyping
+- Resting
+- Celebration
+
+Use the existing animation state identifiers.
+
+Do not introduce a separate character state machine for speech responses.
+
+Suggested initial dialogue:
+
+### Idle
+
+- "Oh, hello!"
+- "Lovely to see you."
+- "Back to work?"
+- "I was just thinking about my next book."
+- "I wonder what happens in the next chapter..."
+- "Shall we write something marvellous?"
+
+### Typing
+
+- "Shhh... I'm concentrating."
+- "The words are coming together."
+- "Just finishing this sentence."
+- "I think we're onto something."
+- "Another chapter awaits."
+- "Don't mind me. I'm in the middle of a thought."
+
+### SpeedTyping
+
+- "One second."
+- "Wait a moment."
+- "Mustn't lose this thought!"
+- "The words won't stop!"
+- "Nearly there!"
+- "Goodness, my fingers!"
+
+### Sleeping
+
+- "Five more minutes..."
+- "Zzz..."
+- "I'll finish that chapter tomorrow..."
+- "Mmm... another cup of tea..."
+- "Just resting my eyes..."
+- "Is it morning already...?"
+
+### SleepingTyping
+
+- "I'm awake... probably."
+- "Where was I...?"
+- "Just a little longer..."
+- "Did I finish that sentence?"
+- "My dreams have excellent punctuation."
+- "I think I'm still writing..."
+
+### Resting
+
+- "A little break does wonders."
+- "Perhaps another cup of tea."
+- "Even writers need a moment."
+- "I wonder if the post has arrived."
+- "The next chapter can wait a minute."
+- "Rather peaceful, isn't it?"
+
+### Celebration
+
+- "We did it!"
+- "Another little victory!"
+- "Splendid work!"
+- "Oh, how wonderful!"
+- "We're making quite a story together."
+- "That calls for another cup of tea!"
+
+Randomly select an appropriate response from the current state's dialogue collection.
+
+Avoid immediately repeating the previous response from the same collection where possible.
+
+Preserve existing forced-sleep and paused-tracking behaviour.
+
+## 12. Dialogue resource structure
+
+Store Quill's dialogue in external development text files, similar to the existing letter templates.
+
+Create:
+
+```text
+Dialogue/
+    Thoughts/
+        Idle/
+        Typing/
+        SpeedTyping/
+        Sleeping/
+        SleepingTyping/
+        Resting/
+        Celebration/
+
+    WelcomeBack/
+        OneDay/
+        ThreeDays/
+        OneWeek/
+        OneMonth/
+        SixMonths/
+```
+
+Populate each folder with six individual UTF-8 text files.
+
+Each file should contain one short speech bubble response.
+
+Use filenames such as:
+
+```text
+001.txt
+002.txt
+003.txt
+004.txt
+005.txt
+006.txt
+```
+
+Use the suggested dialogue above for the initial Thoughts collections.
+
+Keep the dialogue architecture data-driven so that additional responses can be added without modifying C# code.
+
+Include the dialogue resources in the existing development resource import workflow and embed them into the standalone executable.
+
+Do not require access to the original Dialogue directory during normal gameplay.
+
+## 13. Shared speech bubble service
+
+Create or reuse a central speech bubble service responsible for:
+
+- Selecting dialogue.
+- Displaying speech bubbles.
+- Positioning speech bubbles.
+- Managing display duration.
+- Managing fade-out animations.
+- Enforcing cooldowns.
+- Preventing overlapping messages.
+- Dismissing bubbles when appropriate.
+
+Both Quill's Thoughts and Quill Missed You should use this same service.
+
+Do not create duplicate speech bubble UI implementations.
+
+Make the service reusable for possible future character dialogue features.
+
+Do not implement automatic idle thoughts or random unsolicited speech bubbles at this stage.
+
+## 14. New feature — Quill Missed You
+
+When the application is opened after a prolonged absence, Quill should greet the returning user with a short welcome-back message.
+
+Use the existing speech bubble system.
+
+Persist a LastSeenUtc or equivalent timestamp.
+
+Calculate the elapsed time since the application was last used.
+
+Capture the previous saved timestamp before updating it for the current session.
+
+Use UTC timestamps to avoid daylight-saving and time-zone-related issues.
+
+Update the last-seen timestamp:
+
+- During normal existing periodic save operations.
+- When closing the application normally.
+
+Do not continuously write to disk solely to update this value.
+
+Handle unexpected shutdowns gracefully using the most recent persisted timestamp.
+
+## 15. Welcome-back thresholds
+
+Use the following absence thresholds:
+
+- At least 24 hours: OneDay.
+- At least 72 hours: ThreeDays.
+- At least 7 days: OneWeek.
+- At least 30 days: OneMonth.
+- At least 180 days: SixMonths.
+
+Select only the highest applicable threshold.
+
+For example, returning after 35 days should select a OneMonth message, not produce separate messages for every shorter threshold.
+
+Do not show a welcome-back message when the previous absence was less than 24 hours.
+
+Do not show welcome-back dialogue during the application's first-ever launch.
+
+For existing save files without a previous last-seen timestamp, initialise the value without displaying a false prolonged-absence message.
+
+## 16. Welcome-back dialogue
+
+Create six different responses for each absence category.
+
+Use the following initial dialogue.
+
+### OneDay
+
+- "Ready for another chapter?"
+- "Lovely to see you again!"
+- "Shall we pick up where we left off?"
+- "I've got the kettle on."
+- "A new day, a new page."
+- "I've been thinking about our next chapter."
+
+### ThreeDays
+
+- "Oh, how lovely to see you again!"
+- "It's good to have you back."
+- "I've been keeping your seat warm."
+- "Shall we make a little more literary magic?"
+- "I hope you've had a lovely few days."
+- "Our next chapter awaits."
+
+### OneWeek
+
+- "I've been saving a seat for you."
+- "What a pleasure to see you again."
+- "I've had plenty of time to think of new stories."
+- "The bookshelf is right where we left it."
+- "Shall we begin another little adventure?"
+- "It's lovely to have my writing companion back."
+
+### OneMonth
+
+- "There's still so much of our story left to write."
+- "Well, isn't this a lovely surprise?"
+- "Some stories are worth waiting for."
+- "I've kept our place between the pages."
+- "A fresh chapter sounds rather wonderful."
+- "Come in, old friend. The tea is still warm."
+
+### SixMonths
+
+- "Well, hello, old friend."
+- "Some things are worth returning to."
+- "Our story isn't finished just yet."
+- "It's rather wonderful to see you again."
+- "A new chapter, after all this time."
+- "The best stories can always be picked up again."
+
+Keep every welcome-back message warm, friendly and welcoming.
+
+Never make the user feel guilty for being absent.
+
+Avoid dialogue implying that Quill was lonely, unhappy, abandoned or disappointed because the user had not been writing.
+
+## 17. Welcome-back display behaviour
+
+After determining that a welcome-back message is appropriate:
+
+- Wait approximately 1.5 seconds after the writing scene becomes visible.
+- Display one randomly selected message from the appropriate absence category.
+- Use the shared speech bubble service.
+- Preserve the standard four-second display duration and fade-out.
+- Display the message only once per application launch.
+- Do not interrupt existing first-launch dialogs or other modal windows.
+- Do not change Quill's animation state.
+
+If the writing scene is not currently visible, defer the message until it becomes visible.
+
+Do not show the message over the Library, Journal or Mail scenes.
+
+Welcome-back messages may appear while click-through is enabled because they do not require user interaction.
+
+If a welcome-back message is currently visible, ignore click-triggered speech requests until it has disappeared and the normal cooldown requirements are satisfied.
+
+Do not queue multiple welcome-back messages.
+
+## 18. Developer-testing controls
+
+Add the following temporary testing buttons to the cog menu.
+
+### Test: Receive unusual letter
+
+Immediately generate one unusual letter using the normal correspondence generation service.
+
+- Respect the combined unread correspondence capacity.
+- Respect the maximum of one unread unusual letter.
+- Bypass the ordinary 10% selection probability.
+- Update mailbox artwork.
+- Increment the lifetime letters-received statistic.
+- Persist the generated letter.
+- Close the cog menu.
+
+Disable the button when the normal eligibility requirements are not satisfied.
+
+### Test: Quill's thoughts
+
+Display a random speech response appropriate to Quill's current animation state.
+
+Use the normal speech bubble service.
+
+Do not change his animation state.
+
+### Test: Welcome back
+
+Display a welcome-back speech bubble using a randomly selected absence category.
+
+Do not modify the genuine persisted last-seen timestamp.
+
+Do not alter editorial deadlines, fan mail deadlines or gameplay statistics.
+
+Keep all testing controls easily removable before public release.
+
+## 19. Persistence and resource efficiency
+
+Preserve the existing save system and integrate new fields safely.
+
+Ensure that:
+
+- Unusual correspondence persists between application launches.
+- Existing saved letters remain valid.
+- Lifetime letters-received statistics remain accurate.
+- Last-seen timestamps persist correctly.
+- Factory resetting clears new gameplay data.
+- Factory resetting does not delete letter templates or dialogue resources.
+
+Keep the implementation lightweight.
+
+Do not introduce:
+
+- Network requests.
+- AI services.
+- Continuous rendering loops.
+- High-frequency polling.
+- Unnecessary background threads.
+- Continuous disk writes.
+- Additional character animation states.
+
+Reuse existing services and WPF animations wherever practical.
+
+The speech bubble system should consume no ongoing resources while inactive.
+
+## 20. Acceptance testing
+
+Verify the following:
+
+### Mailbox
+
+- Three unread fan letters fill the correspondence capacity.
+- Reading one immediately frees capacity.
+- Read letters remain available for 12 hours.
+- Read letters do not count towards the unread capacity.
+- A mailbox containing only read letters displays the closed artwork.
+- Clicking that closed mailbox displays its retained letters.
+- No mail today appears only when no letters exist.
+- Editorial acceptance letters always arrive.
+
+### Unusual correspondence
+
+- Unusual letters arrive less frequently than ordinary fan mail.
+- No more than one unread unusual letter exists.
+- Offline catch-up cannot generate multiple unusual letters.
+- Unusual correspondence uses consistent modular templates.
+- Previously read unusual letters do not prevent future arrivals.
+- Unusual letters do not trigger publication.
+
+### Quill's Thoughts
+
+- Clicking Quill displays an appropriate response.
+- Rapid clicking respects the five-second cooldown.
+- Speech bubbles fade out automatically.
+- Dragging the window does not trigger dialogue.
+- Click-through prevents click-triggered dialogue.
+- Sleeping dialogue does not wake Quill.
+- Dialogue does not interrupt animation playback.
+- Speech bubbles do not obscure important controls or extend beyond the application window.
+
+### Quill Missed You
+
+- No greeting appears on first launch.
+- No greeting appears after an absence shorter than 24 hours.
+- Correct dialogue categories are selected at every absence threshold.
+- Only the highest applicable threshold is used.
+- Only one greeting appears per launch.
+- Welcome-back dialogue does not interfere with normal gameplay.
+
+Use an injectable clock or existing test-time mechanism to verify time-based behaviour without waiting for real-world durations.
+
+Implement these changes directly in the existing project, populate all required text files, rebuild the application and report the changes and testing results.
+
+Preserve all unrelated functionality.

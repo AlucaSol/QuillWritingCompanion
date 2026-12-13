@@ -1,0 +1,145 @@
+{
+    "version":  "2.0.0",
+    "tasks":  [
+                  {
+                      "label":  "TyperMan: Import Artwork",
+                      "type":  "process",
+                      "command":  "${env:WINDIR}/System32/WindowsPowerShell/v1.0/powershell.exe",
+                      "args":  [
+                                   "-NoProfile",
+                                   "-ExecutionPolicy",
+                                   "Bypass",
+                                   "-File",
+                                   "${workspaceFolder}/tools/artwork.ps1",
+                                   "-Mode",
+                                   "Import"
+                               ],
+                      "problemMatcher":  "$msCompile",
+                      "options":  {
+                                      "cwd":  "${workspaceFolder}"
+                                  }
+                  },
+                  {
+                      "label":  "TyperMan: Rebuild All Artwork",
+                      "type":  "process",
+                      "command":  "${env:WINDIR}/System32/WindowsPowerShell/v1.0/powershell.exe",
+                      "args":  [
+                                   "-NoProfile",
+                                   "-ExecutionPolicy",
+                                   "Bypass",
+                                   "-File",
+                                   "${workspaceFolder}/tools/artwork.ps1",
+                                   "-Mode",
+                                   "Rebuild"
+                               ],
+                      "problemMatcher":  "$msCompile",
+                      "options":  {
+                                      "cwd":  "${workspaceFolder}"
+                                  }
+                  },
+                  {
+                      "label":  "TyperMan: Validate Artwork",
+                      "type":  "process",
+                      "command":  "${env:WINDIR}/System32/WindowsPowerShell/v1.0/powershell.exe",
+                      "args":  [
+                                   "-NoProfile",
+                                   "-ExecutionPolicy",
+                                   "Bypass",
+                                   "-File",
+                                   "${workspaceFolder}/tools/artwork.ps1",
+                                   "-Mode",
+                                   "Validate"
+                               ],
+                      "problemMatcher":  "$msCompile",
+                      "options":  {
+                                      "cwd":  "${workspaceFolder}"
+                                  }
+                  },
+                  {
+                      "label":  "TyperMan: Import Artwork and Run",
+                      "type":  "process",
+                      "command":  "${env:WINDIR}/System32/WindowsPowerShell/v1.0/powershell.exe",
+                      "args":  [
+                                   "-NoProfile",
+                                   "-ExecutionPolicy",
+                                   "Bypass",
+                                   "-File",
+                                   "${workspaceFolder}/tools/artwork.ps1",
+                                   "-Mode",
+                                   "ImportAndRun"
+                               ],
+                      "problemMatcher":  "$msCompile",
+                      "options":  {
+                                      "cwd":  "${workspaceFolder}"
+                                  }
+                  },
+                  {
+                      "label":  "TyperMan: Preview Artwork",
+                      "type":  "process",
+                      "command":  "${env:WINDIR}/System32/WindowsPowerShell/v1.0/powershell.exe",
+                      "args":  [
+                                   "-NoProfile",
+                                   "-ExecutionPolicy",
+                                   "Bypass",
+                                   "-File",
+                                   "${workspaceFolder}/tools/artwork.ps1",
+                                   "-Mode",
+                                   "Preview"
+                               ],
+                      "problemMatcher":  "$msCompile",
+                      "options":  {
+                                      "cwd":  "${workspaceFolder}"
+                                  }
+                  },
+                  {
+                      "label":  "TyperMan: Build",
+                      "type":  "process",
+                      "command":  "${env:WINDIR}/System32/WindowsPowerShell/v1.0/powershell.exe",
+                      "args":  [
+                                   "-NoProfile",
+                                   "-ExecutionPolicy",
+                                   "Bypass",
+                                   "-File",
+                                   "${workspaceFolder}/tools/develop.ps1",
+                                   "-Action",
+                                   "Build"
+                               ],
+                      "problemMatcher":  "$msCompile",
+                      "group":  {
+                                    "kind":  "build",
+                                    "isDefault":  true
+                                }
+                  },
+                  {
+                      "label":  "TyperMan: Run",
+                      "type":  "process",
+                      "command":  "${env:WINDIR}/System32/WindowsPowerShell/v1.0/powershell.exe",
+                      "args":  [
+                                   "-NoProfile",
+                                   "-ExecutionPolicy",
+                                   "Bypass",
+                                   "-File",
+                                   "${workspaceFolder}/tools/develop.ps1",
+                                   "-Action",
+                                   "Run"
+                               ],
+                      "problemMatcher":  "$msCompile"
+                  },
+                  {
+                      "label":  "TyperMan: Preview Library",
+                      "type":  "process",
+                      "command":  "${env:WINDIR}/System32/WindowsPowerShell/v1.0/powershell.exe",
+                      "args":  [
+                                   "-NoProfile",
+                                   "-ExecutionPolicy",
+                                   "Bypass",
+                                   "-File",
+                                   "${workspaceFolder}/tools/library-preview.ps1"
+                               ],
+                      "problemMatcher":  "$msCompile",
+                      "options":  {
+                                      "cwd":  "${workspaceFolder}"
+                                  }
+                  }
+              ]
+}

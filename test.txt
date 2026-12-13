@@ -1,0 +1,110 @@
+Implement the functionality of the existing **Achievements** button in the TyperMan cog menu.
+
+### Behaviour
+- When the user clicks **Achievements**, close the cog dropdown and open a new **Achievements scene**.
+- This scene should behave similarly to the existing Library scene:
+  - keep the **back arrow**
+  - keep the **settings cog**
+  - allow the user to return to the home scene via the back arrow
+  - clicking **Achievements** again from the cog menu should also return to the home scene if that is consistent with the current scene-toggle architecture
+
+### Background artwork
+- Load the open-book artwork from `Artwork/Achievements/`
+- Use it as the **background image** for the Achievements scene
+- Preserve transparency and aspect ratio
+- Scale it to fill the available scene area while still leaving a reasonable visible margin for the cog and back arrow
+- Do not stretch the image non-uniformly
+
+### Coordinate system
+The supplied book artwork uses an original reference size of **1254 × 1254** pixels.
+
+Use this original image size as the logical layout coordinate space for placing the achievement text regions.
+
+Define two safe text regions so that text does not overflow the page edges.
+
+#### Left page safe text region
+- `X = 105`
+- `Y = 175`
+- `Width = 445`
+- `Height = 730`
+
+#### Right page safe text region
+- `X = 705`
+- `Y = 175`
+- `Width = 445`
+- `Height = 730`
+
+These coordinates are intentionally conservative so that text stays well within the cream page area and does not overlap:
+- the dark page outlines
+- the centre spine/gutter
+- the bottom curved page edges
+- the page-curl corners
+
+Put these values in a central config class, such as `AchievementsLayoutConfig.cs`, so they can easily be adjusted later.
+
+### Layout/rendering
+- Render the book background and the text content in the same shared coordinate space
+- Prefer a fixed-size `Canvas` or equivalent inside a `Viewbox`
+- The text areas should scale together with the book image
+- Do not position the text boxes using arbitrary relative margins disconnected from the book artwork
+
+### Left page content
+The left page should contain:
+
+1. A line near the top:
+   - `Date started: dd/MM/yyyy`
+   - This should use the system date from when the app was first opened for the very first time
+   - Use the already persisted first-launch/start date if available
+   - If that value does not yet exist, add it to persistent app/game data and initialise it on first launch only
+
+2. Beneath that, a header:
+   - `Total Words Written : `
+   - followed by the total word count across all books and writing progress
+   - Prefer the existing authoritative lifetime total if one already exists
+   - Otherwise calculate from the saved manuscript/gameplay data in a consistent way
+
+### Right page content
+The right page should contain:
+
+1. Header:
+   - `Published Books`
+
+2. Beneath the header:
+   - a vertically scrollable dot-point list of **all published book names**
+
+Important:
+- This list must use the full persistent set of published manuscripts
+- Do **not** use only the currently visible bookshelf slots
+- Do **not** allow the circular bookshelf replacement logic to remove older entries from the achievements list
+- If book 13 visually replaces book 1 on the bookshelf, both books must still exist in the Achievements list
+- Show the **newest published book first**
+- Older published books should appear lower in the list
+- Use publication sequence number or publication date descending to determine order
+
+### Scroll behaviour
+- Both page text areas may use vertically scrollable containers
+- Transparent or visually subtle text containers are preferred
+- Do not place large opaque rectangles over the book art unless necessary
+- The scrollable content must remain clipped to the page bounds
+
+### Styling
+- Use clean readable text
+- Headers should be visually distinct, e.g. slightly larger and bold
+- Keep the overall look simple and in keeping with the cosy book aesthetic
+- Avoid text overflowing outside the safe regions
+
+### Persistence/data requirements
+- The Achievements scene must be driven by real saved gameplay data
+- Published books shown here must persist even when they are no longer visible on the bookshelf
+- Preserve all existing manuscript, publication, bookshelf and gameplay systems
+
+### Do not change
+Do not modify:
+- mushroom animation logic
+- keyboard tracking
+- manuscript progression
+- bookshelf replacement rules
+- window pin/click-through behaviour
+- artwork import pipeline, except as needed to load the Achievements background image
+
+Implement this directly in the existing project.

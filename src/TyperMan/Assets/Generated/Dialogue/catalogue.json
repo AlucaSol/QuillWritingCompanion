@@ -1,0 +1,100 @@
+{
+  "Collections": {
+    "Thoughts/Idle": [
+      "Oh, hello!",
+      "Lovely to see you.",
+      "Back to work?",
+      "I was just thinking about my next book.",
+      "I wonder what happens in the next chapter...",
+      "Shall we write something marvellous?"
+    ],
+    "Thoughts/Typing": [
+      "Shhh... I\u0027m concentrating.",
+      "The words are coming together.",
+      "Just finishing this sentence.",
+      "I think we\u0027re onto something.",
+      "Another chapter awaits.",
+      "Don\u0027t mind me. I\u0027m in the middle of a thought."
+    ],
+    "Thoughts/SpeedTyping": [
+      "One second.",
+      "Wait a moment.",
+      "Mustn\u0027t lose this thought!",
+      "The words won\u0027t stop!",
+      "Nearly there!",
+      "Goodness, my fingers!"
+    ],
+    "Thoughts/Sleeping": [
+      "Five more minutes...",
+      "Zzz...",
+      "I\u0027ll finish that chapter tomorrow...",
+      "Mmm... another cup of tea...",
+      "Just resting my eyes...",
+      "Is it morning already...?"
+    ],
+    "Thoughts/SleepingTyping": [
+      "I\u0027m awake... probably.",
+      "Where was I...?",
+      "Just a little longer...",
+      "Did I finish that sentence?",
+      "My dreams have excellent punctuation.",
+      "I think I\u0027m still writing..."
+    ],
+    "Thoughts/Resting": [
+      "A little break does wonders.",
+      "Perhaps another cup of tea.",
+      "Even writers need a moment.",
+      "I wonder if the post has arrived.",
+      "The next chapter can wait a minute.",
+      "Rather peaceful, isn\u0027t it?"
+    ],
+    "Thoughts/Celebration": [
+      "We did it!",
+      "Another little victory!",
+      "Splendid work!",
+      "Oh, how wonderful!",
+      "We\u0027re making quite a story together.",
+      "That calls for another cup of tea!"
+    ],
+    "WelcomeBack/SixMonths": [
+      "Well, hello, old friend.",
+      "Some things are worth returning to.",
+      "Our story isn\u0027t finished just yet.",
+      "It\u0027s rather wonderful to see you again.",
+      "A new chapter, after all this time.",
+      "The best stories can always be picked up again."
+    ],
+    "WelcomeBack/OneMonth": [
+      "There\u0027s still so much of our story left to write.",
+      "Well, isn\u0027t this a lovely surprise?",
+      "Some stories are worth waiting for.",
+      "I\u0027ve kept our place between the pages.",
+      "A fresh chapter sounds rather wonderful.",
+      "Come in, old friend. The tea is still warm."
+    ],
+    "WelcomeBack/OneWeek": [
+      "I\u0027ve been saving a seat for you.",
+      "What a pleasure to see you again.",
+      "I\u0027ve had plenty of time to think of new stories.",
+      "The bookshelf is right where we left it.",
+      "Shall we begin another little adventure?",
+      "It\u0027s lovely to have my writing companion back."
+    ],
+    "WelcomeBack/ThreeDays": [
+      "Oh, how lovely to see you again!",
+      "It\u0027s good to have you back.",
+      "I\u0027ve been keeping your seat warm.",
+      "Shall we make a little more literary magic?",
+      "I hope you\u0027ve had a lovely few days.",
+      "Our next chapter awaits."
+    ],
+    "WelcomeBack/OneDay": [
+      "Ready for another chapter?",
+      "Lovely to see you again!",
+      "Shall we pick up where we left off?",
+      "I\u0027ve got the kettle on.",
+      "A new day, a new page.",
+      "I\u0027ve been thinking about our next chapter."
+    ]
+  }
+}

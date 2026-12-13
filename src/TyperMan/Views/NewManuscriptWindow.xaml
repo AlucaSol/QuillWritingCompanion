@@ -1,0 +1,30 @@
+<Window Icon="/TyperMan;component/Assets/Icons/Quill.ico" x:Class="TyperMan.Views.NewManuscriptWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Quill's New Manuscript" Width="380" SizeToContent="Height"
+ ResizeMode="NoResize" WindowStartupLocation="CenterScreen" Background="{StaticResource Paper}" Foreground="{StaticResource Ink}">
+ <Window.Resources>
+  <Style TargetType="RadioButton">
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="RadioButton">
+    <Border x:Name="Surface" Background="#E5DFCE" BorderBrush="#ABA18B" BorderThickness="1" CornerRadius="4" Padding="8,6">
+     <ContentPresenter/>
+    </Border>
+    <ControlTemplate.Triggers>
+     <Trigger Property="IsChecked" Value="True"><Setter TargetName="Surface" Property="Background" Value="#BDCCAE"/><Setter TargetName="Surface" Property="BorderBrush" Value="#657859"/></Trigger>
+     <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="Surface" Property="BorderThickness" Value="2"/></Trigger>
+    </ControlTemplate.Triggers>
+   </ControlTemplate></Setter.Value></Setter>
+  </Style>
+ </Window.Resources>
+ <StackPanel Margin="24">
+  <TextBlock Text="Quill's New Manuscript" FontSize="24" FontWeight="SemiBold" Margin="0,0,0,20"/>
+  <TextBlock Text="Title:" Margin="0,0,0,6"/>
+  <DockPanel><Button DockPanel.Dock="Right" Content="⟳" Width="34" Margin="6,0,0,0" Click="Randomize" ToolTip="Suggest another title"/>
+   <TextBox Text="{Binding Title, UpdateSourceTrigger=PropertyChanged}" Padding="6" MaxLength="200" AutomationProperties.Name="Book title"/>
+  </DockPanel>
+  <TextBlock Text="Genre:" Margin="0,18,0,7"/>
+  <WrapPanel x:Name="Genres"/>
+  <TextBlock Text="{Binding TargetLabel}" FontSize="11" Margin="0,10,0,20"/>
+  <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+   <Button Content="Begin writing" IsEnabled="{Binding CanBegin}" Click="Begin" Padding="12,7"/>
+  </StackPanel>
+ </StackPanel>
+</Window>

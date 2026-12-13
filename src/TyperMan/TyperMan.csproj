@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <PublishTrimmed>false</PublishTrimmed>
+    <AssemblyName>TyperMan</AssemblyName>
+    <ApplicationIcon>Assets/Icons/Quill.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Assets/Fonts/*.otf" />
+    <Resource Include="Assets/Icons/Quill.ico" />
+    <ProjectReference Include="../TyperMan.Core/TyperMan.Core.csproj" />
+    <ProjectReference Include="../TyperMan.Animation/TyperMan.Animation.csproj" />
+    <Resource Include="Assets/Character/**/*.png" />
+    <Resource Include="Assets/Generated/**/*.png" />
+    <Resource Include="Assets/Generated/animations.json" />
+    <Resource Include="Assets/Generated/Library/assets.json" />
+    <Resource Include="Assets/Generated/Letters/catalogue.json" />
+    <Resource Include="Assets/Generated/Dialogue/catalogue.json" />
+    <Resource Include="../../Artwork/Achievements/achievements.png" Link="Assets/Achievements/background.png" />
+    <Resource Include="../../Artwork/Icons/back.png" Link="Assets/Icons/back.png" />
+  </ItemGroup>
+</Project>

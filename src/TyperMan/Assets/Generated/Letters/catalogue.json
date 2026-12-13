@@ -1,0 +1,1700 @@
+{
+  "UnusualProbability": 0.1,
+  "FanMailIntervalHours": 18,
+  "MaximumFanMailLetters": 3,
+  "Pools": {
+    "EditorialAcceptance": {
+      "Subjects": [
+        "Your manuscript has been accepted",
+        "An author\u0027s copy for your shelf",
+        "A welcome decision about {BookTitle}",
+        "Good news from the editorial desk",
+        "Your book is ready to come home",
+        "A publication letter for you"
+      ],
+      "Greetings": [
+        "Dear author,",
+        "Dear valued writer,",
+        "Warm greetings from the editorial desk,",
+        "Dear literary colleague,",
+        "To our much-appreciated author,",
+        "Greetings from the publishing office,"
+      ],
+      "MainParagraphs": [
+        "We greatly enjoyed reading \u0022{BookTitle}\u0022 and are delighted to accept it for publication. Enclosed is your author\u0027s copy of the completed book, with our warm appreciation for your work.",
+        "It was a pleasure to spend time with \u0022{BookTitle}\u0022. Your manuscript has been accepted for publication, and your author\u0027s copy of the finished book is enclosed. We hope its arrival brightens your day.",
+        "Thank you for entrusting \u0022{BookTitle}\u0022 to our desk. We enjoyed the manuscript and gladly accept it for publication. We have enclosed your author\u0027s copy of the completed book for your shelf.",
+        "Reading \u0022{BookTitle}\u0022 was an enjoyable part of the editorial week. We confirm its acceptance for publication. Your author\u0027s copy of the finished book is enclosed with this letter.",
+        "We enjoyed \u0022{BookTitle}\u0022 and happily accept your manuscript for publication. Your author\u0027s copy of the completed book is enclosed. It is a pleasure to send your patient work home.",
+        "Good news for \u0022{BookTitle}\u0022: we enjoyed reading it and have accepted your manuscript for publication. Enclosed is your author\u0027s copy of the completed book. We wish it a happy place on your bookshelf."
+      ],
+      "Names": [
+        "Edmund Fernsworth",
+        "Harriet Quillford",
+        "Miriam Reedwell",
+        "Alfred Mossbank",
+        "Winifred Pagewood",
+        "Cecily Inkfern"
+      ],
+      "GenreSignOffs/Fantasy": [
+        "May your quill find welcoming kingdoms,",
+        "With wishes for enchanted writing hours,",
+        "Here is to the worlds waiting in your imagination,",
+        "May wonder remain at your desk,",
+        "With regards from our corner of the realm,",
+        "Until your next journey into the imagined,"
+      ],
+      "GenreSignOffs/ScienceFiction": [
+        "With wishes for your next literary orbit,",
+        "May curiosity guide your next launch,",
+        "Here is to horizons beyond your desk,",
+        "With appreciation across imagined light-years,",
+        "May your next writing mission be happy,",
+        "Until another signal reaches our station,"
+      ],
+      "GenreSignOffs/Romance": [
+        "With wishes for the stories close to your heart,",
+        "May affection for your craft grow,",
+        "With heartfelt thanks from our desk,",
+        "Here is to another fond meeting of pen and paper,",
+        "May your next chapter find a welcoming home,",
+        "With good wishes for your literary hopes,"
+      ],
+      "GenreSignOffs/Drama": [
+        "With appreciation for your storytelling dedication,",
+        "May your next writing hour offer perspective,",
+        "With regards as this chapter of work concludes,",
+        "Here is to the possibilities of your next manuscript,",
+        "May your patient work find its audience,",
+        "Until another story brings us together,"
+      ],
+      "GenreSignOffs/Mystery": [
+        "Until your next literary enquiry reaches us,",
+        "With our appreciation firmly on record,",
+        "May curiosity accompany your manuscript,",
+        "Here is to another case of pen meeting paper,",
+        "With wishes from the editorial evidence room,",
+        "Until the next envelope reveals your work,"
+      ],
+      "GenreSignOffs/Poetry": [
+        "May your ink make room for wonder,",
+        "With appreciation for your work in words,",
+        "Here is to the possibilities of another page,",
+        "May your writing hour find its music,",
+        "With good wishes for the lines unwritten,",
+        "Until another offering of words reaches us,"
+      ],
+      "GenreSignOffs/Adventure": [
+        "Onwards to your next writing expedition,",
+        "May your next manuscript find a fair wind,",
+        "With wishes from this stop on the trail,",
+        "Here is to horizons ahead of your quill,",
+        "May your literary compass lead you well,",
+        "Until the next journey brings a manuscript to our door,"
+      ]
+    },
+    "FanMail/Fantasy/MedievalCorrespondent": {
+      "Subjects": [
+        "News from the candlelit scriptorium",
+        "A reader writes from the candlelit scriptorium",
+        "Thanks from the candlelit scriptorium",
+        "A discovery at the candlelit scriptorium",
+        "An evening at the candlelit scriptorium",
+        "Post from the candlelit scriptorium"
+      ],
+      "Greetings": [
+        "Most esteemed scribe,",
+        "Good keeper of the quill,",
+        "Honoured chronicler,",
+        "To thee, diligent wordsmith,",
+        "Worthy friend of ink and parchment,",
+        "Gentle author, receive my greeting,"
+      ],
+      "Openings": [
+        "Thy volume, \u0022{BookTitle}\u0022, hath found a welcome place in my chamber.",
+        "I lately passed a candlelit hour in the company of \u0022{BookTitle}\u0022.",
+        "A copy of \u0022{BookTitle}\u0022 came to my keeping, and I gladly opened it.",
+        "Pray know that \u0022{BookTitle}\u0022 accompanied my evening by the hearth.",
+        "I took thy \u0022{BookTitle}\u0022 from the shelf when my duties were done.",
+        "My quiet leisure was lately given to thy book, \u0022{BookTitle}\u0022."
+      ],
+      "MainParagraphs": [
+        "My candle burned low whilst I lingered with thy volume. The steward blames a draught; I suspect a contented reader.",
+        "I have set aside a place for thy book beside my finest chronicles. It need not compete with the tax ledger for affection.",
+        "The castle bell announced supper, yet my bookmark remained unemployed. Such is the quiet peril of a comfortable reading chair.",
+        "Pray accept the thanks of a scribe whose own quill has lately been obstinate. Thy industry has persuaded it to stir again.",
+        "Our reading circle met beneath the old banners. I brought thy volume, and enough biscuits to uphold the honour of our household.",
+        "A travelling bookbinder admired the care with which I wrapped thy book. Pleasant company deserves safe passage."
+      ],
+      "Closings": [
+        "May thy quill find willing service upon the morrow.",
+        "Pray continue thy craft at a pace befitting a peaceful heart.",
+        "I shall welcome word of thy next volume.",
+        "May ink and patience attend thy labours kindly.",
+        "Rest thee well between the pages thou dost fashion.",
+        "My household sends encouragement for thy future chronicles."
+      ],
+      "SignOffs": [
+        "In fellowship of ink,",
+        "In fellowship of ink and a tip of the hat,",
+        "In fellowship of ink from your reader,",
+        "In fellowship of ink until another letter,",
+        "In fellowship of ink and every good wish,",
+        "In fellowship of ink across the miles,"
+      ],
+      "Names": [
+        "Sir Oswin Reed",
+        "Dame Elspeth Vellum",
+        "Brother Cedric Page",
+        "Lady Maud Ashcombe",
+        "Scribe Bertram Holt",
+        "Sir Rowan Fairweather"
+      ]
+    },
+    "FanMail/Fantasy/MysticalEnthusiast": {
+      "Subjects": [
+        "News from the moonlit observatory",
+        "A reader writes from the moonlit observatory",
+        "Thanks from the moonlit observatory",
+        "A discovery at the moonlit observatory",
+        "An evening at the moonlit observatory",
+        "Post from the moonlit observatory"
+      ],
+      "Greetings": [
+        "Dear weaver of imagined worlds,",
+        "Greetings, weaver of imagined worlds,",
+        "To the weaver of imagined worlds,",
+        "Good evening, weaver of imagined worlds,",
+        "Warm salutations, weaver of imagined worlds,",
+        "A friendly hello to the weaver of imagined worlds,"
+      ],
+      "Openings": [
+        "A copy of \u0022{BookTitle}\u0022 has reached the moonlit observatory. I have been enjoying its company.",
+        "I carried \u0022{BookTitle}\u0022 to the moonlit observatory for a reading hour.",
+        "Here at the moonlit observatory, I have recently made time for \u0022{BookTitle}\u0022.",
+        "My latest reading companion at the moonlit observatory is \u0022{BookTitle}\u0022.",
+        "I wanted to write after an evening with \u0022{BookTitle}\u0022 at the moonlit observatory.",
+        "Your \u0022{BookTitle}\u0022 has a place among the books I keep at the moonlit observatory."
+      ],
+      "MainParagraphs": [
+        "I left lavender beside my reading lamp. By morning the room seemed to have acquired an extra measure of wonder.",
+        "The moon was hidden tonight, but a book and tea supplied sufficient enchantment.",
+        "My cat insists on sitting near this volume. Whether she senses literary magic or likes the warm cushion remains uncertain.",
+        "I took a reading break in the fern garden. Ordinary leaves look wonderfully improbable after an evening spent imagining.",
+        "My telescope has shared its allotted hours with a book. The stars have been very understanding.",
+        "I meant to catalogue my curious stones. Instead I enjoyed an hour of reading; the stones have lodged no complaint."
+      ],
+      "Closings": [
+        "May your next writing hour bring the pleasure we value at the moonlit observatory.",
+        "There is room for another book at the moonlit observatory. I hope you keep writing.",
+        "Accept the encouragement of a contented reader from the moonlit observatory.",
+        "I look forward to your future publications here at the moonlit observatory.",
+        "Keep time for your own comfort, too. Sound advice from the moonlit observatory.",
+        "I leave you to your quill, with friendly wishes from the moonlit observatory."
+      ],
+      "SignOffs": [
+        "Under kindly constellations,",
+        "Under kindly constellations and a tip of the hat,",
+        "Under kindly constellations from your reader,",
+        "Under kindly constellations until another letter,",
+        "Under kindly constellations and every good wish,",
+        "Under kindly constellations across the miles,"
+      ],
+      "Names": [
+        "Selene Mossglass",
+        "Aster Dewspell",
+        "Mira Fernlight",
+        "Orin Starwillow",
+        "Liora Mistwell",
+        "Tamsin Nightbloom"
+      ]
+    },
+    "FanMail/Fantasy/WhimsicalStoryteller": {
+      "Subjects": [
+        "News from the teapot village",
+        "A reader writes from the teapot village",
+        "Thanks from the teapot village",
+        "A discovery at the teapot village",
+        "An evening at the teapot village",
+        "Post from the teapot village"
+      ],
+      "Greetings": [
+        "Dear friend of wandering tales,",
+        "Greetings, friend of wandering tales,",
+        "To the friend of wandering tales,",
+        "Good evening, friend of wandering tales,",
+        "Warm salutations, friend of wandering tales,",
+        "A friendly hello to the friend of wandering tales,"
+      ],
+      "Openings": [
+        "A copy of \u0022{BookTitle}\u0022 has reached the teapot village. I have been enjoying its company.",
+        "I carried \u0022{BookTitle}\u0022 to the teapot village for a reading hour.",
+        "Here at the teapot village, I have recently made time for \u0022{BookTitle}\u0022.",
+        "My latest reading companion at the teapot village is \u0022{BookTitle}\u0022.",
+        "I wanted to write after an evening with \u0022{BookTitle}\u0022 at the teapot village.",
+        "Your \u0022{BookTitle}\u0022 has a place among the books I keep at the teapot village."
+      ],
+      "MainParagraphs": [
+        "My reading stool has three legs and great ambitions. We both enjoyed the evening, though only one of us wobbled.",
+        "I organised a literary picnic. The ants preferred the cake, but the book deserved an equally enthusiastic audience.",
+        "A hedgehog asked why I smiled at paper. Explaining books to someone wearing a pincushion took most of the afternoon.",
+        "My bookmark ribbon has retired from gift wrapping. It is delighted to have another occupation involving pleasant surprises.",
+        "The village kettle whistles whenever a reader gets comfortable. I suspect it wants someone to write its memoirs.",
+        "I read in the bakery queue until I forgot whether I wanted buns or simply another quiet minute."
+      ],
+      "Closings": [
+        "May your next writing hour bring the pleasure we value at the teapot village.",
+        "There is room for another book at the teapot village. I hope you keep writing.",
+        "Accept the encouragement of a contented reader from the teapot village.",
+        "I look forward to your future publications here at the teapot village.",
+        "Keep time for your own comfort, too. Sound advice from the teapot village.",
+        "I leave you to your quill, with friendly wishes from the teapot village."
+      ],
+      "SignOffs": [
+        "With a pocketful of friendly nonsense,",
+        "With a pocketful of friendly nonsense and a tip of the hat,",
+        "With a pocketful of friendly nonsense from your reader,",
+        "With a pocketful of friendly nonsense until another letter,",
+        "With a pocketful of friendly nonsense and every good wish,",
+        "With a pocketful of friendly nonsense across the miles,"
+      ],
+      "Names": [
+        "Pip Thistletop",
+        "Bunty Acornwhistle",
+        "Mabel Crumbcoat",
+        "Tobias Teacup",
+        "Nell Buttonfern",
+        "Wicket Puddleby"
+      ]
+    },
+    "FanMail/ScienceFiction/EccentricScientist": {
+      "Subjects": [
+        "News from the biscuit-powered laboratory",
+        "A reader writes from the biscuit-powered laboratory",
+        "Thanks from the biscuit-powered laboratory",
+        "A discovery at the biscuit-powered laboratory",
+        "An evening at the biscuit-powered laboratory",
+        "Post from the biscuit-powered laboratory"
+      ],
+      "Greetings": [
+        "Esteemed investigator of possibility,",
+        "Dear colleague in speculative inquiry,",
+        "Salutations, narrative engineer,",
+        "To the distinguished practitioner of ink,",
+        "Greetings from the experimental reading department,",
+        "Dear architect of hypothetical worlds,"
+      ],
+      "Openings": [
+        "I have recently allocated observational time to \u0022{BookTitle}\u0022.",
+        "My latest experiment involved \u0022{BookTitle}\u0022, a lamp and a willing reader.",
+        "\u0022{BookTitle}\u0022 entered my personal research library this week.",
+        "I selected \u0022{BookTitle}\u0022 for an unhurried investigation of leisure.",
+        "The volume labelled \u0022{BookTitle}\u0022 has received my full voluntary attention.",
+        "An enjoyable reading session with \u0022{BookTitle}\u0022 prompts this field report."
+      ],
+      "MainParagraphs": [
+        "My reading apparatus is a chair and a lamp. Despite modest instrumentation, the pleasure readings are consistent.",
+        "I measured literary absorption with a kitchen timer. The experiment ended when I forgot to start the timer.",
+        "Trials indicate that tea cools faster when its owner is reading. Peer review from the kettle remains inconclusive.",
+        "I revised my timetable to allow spontaneous curiosity. This is a technical term for leaving the laboratory with a book.",
+        "My assistant proposed a control group without biscuits. I rejected the design on compassionate grounds.",
+        "The observatory detected a scientist voluntarily sitting still. Investigation suggests a comfortable book is responsible."
+      ],
+      "Closings": [
+        "Further publications would provide welcome material for future observations.",
+        "May your next writing session enjoy unusually favourable laboratory conditions.",
+        "I recommend continued exploration, with regular tea breaks as a control measure.",
+        "Your future literary experiments have an interested observer here.",
+        "Please regard this as positive feedback, without a requirement to submit a graph.",
+        "I await further work with a scientifically defensible degree of enthusiasm."
+      ],
+      "SignOffs": [
+        "With experimentally verified appreciation,",
+        "With experimentally verified appreciation and a tip of the hat,",
+        "With experimentally verified appreciation from your reader,",
+        "With experimentally verified appreciation until another letter,",
+        "With experimentally verified appreciation and every good wish,",
+        "With experimentally verified appreciation across the miles,"
+      ],
+      "Names": [
+        "Professor Ada Quillvolt",
+        "Doctor Felix Coil",
+        "Professor Iona Fluxwell",
+        "Doctor Basil Orbit",
+        "Professor Vera Spindle",
+        "Doctor Hugo Tinkerton"
+      ]
+    },
+    "FanMail/ScienceFiction/FuturisticSlang": {
+      "Subjects": [
+        "News from the neon reading dock",
+        "A reader writes from the neon reading dock",
+        "Thanks from the neon reading dock",
+        "A discovery at the neon reading dock",
+        "An evening at the neon reading dock",
+        "Post from the neon reading dock"
+      ],
+      "Greetings": [
+        "Hey, star-bright storyteller!",
+        "Yo, keeper of the storywave!",
+        "Bright pings, wordsmith!",
+        "Greetings from the glow-zone!",
+        "Hey there, page pilot!",
+        "Good cycles, ink captain!"
+      ],
+      "Openings": [
+        "Just docked with \u0022{BookTitle}\u0022 for a proper reading session. Very good orbit.",
+        "\u0022{BookTitle}\u0022 landed on my shelf. Naturally I went straight into page-mode.",
+        "Picked up \u0022{BookTitle}\u0022 on my last station stop. That was a bright choice.",
+        "My downtime feed now features \u0022{BookTitle}\u0022. Screens can wait their turn.",
+        "Made a little quiet-zone for \u0022{BookTitle}\u0022 tonight. Highly recommended manoeuvre.",
+        "Finally synced my spare time with \u0022{BookTitle}\u0022. No cables required."
+      ],
+      "MainParagraphs": [
+        "Absolute glow-mode evening: warm noodles, quiet cabin, paperback secured. Sometimes the best upgrade has no charging port.",
+        "My wrist-screen advertised faster relaxation. I muted it and carried on reading. Very premium decision.",
+        "The tram did three sky-loops before I remembered my stop. No worries: the conductor runs a floating book club.",
+        "I declared a screen-snooze and opened a real book. The room felt six galaxies less noisy.",
+        "My flatmate calls this my orbit-chair phase. A mug and a book form a stable little system.",
+        "The cafe has a zero-gravity shelf. Sounds flash until you chase your bookmark. Reading on the floor gets five comets."
+      ],
+      "Closings": [
+        "Keep that storywave rolling, at whatever speed suits you.",
+        "Catch you on the next book-orbit, wordsmith.",
+        "Sending a bright-ping for your next writing session.",
+        "Recharge between chapters. Even stars need a quiet cycle.",
+        "Your next publication has a welcome docking slot here.",
+        "Stay cosy and keep the imagination thrusters ticking."
+      ],
+      "SignOffs": [
+        "Bright pings and good pages,",
+        "Catch you on the storywave,",
+        "Five comets of appreciation,",
+        "Stay glow-mode,",
+        "Over and happily out,",
+        "From your orbit-chair crew,"
+      ],
+      "Names": [
+        "Nova Glimmerbyte",
+        "Jax Moonzip",
+        "Tali Circuitpop",
+        "Remy Starloop",
+        "Zee Cometstep",
+        "Kira Glowshift"
+      ]
+    },
+    "FanMail/ScienceFiction/RoboticCorrespondent": {
+      "Subjects": [
+        "Literary assessment received",
+        "Positive reader telemetry",
+        "Leisure cycle report",
+        "Appreciation packet for author",
+        "Book acquisition acknowledgement",
+        "Friendly transmission pending"
+      ],
+      "Greetings": [
+        "Connection established: author unit,",
+        "Recipient verified: literary creator,",
+        "Salutation protocol initiated,",
+        "Attention: narrative production unit,",
+        "Friendly transmission to the author,",
+        "Author channel open. Greetings,"
+      ],
+      "Openings": [
+        "Reading task completed: \u0022{BookTitle}\u0022. Appreciation message follows.",
+        "Library acquisition confirmed: \u0022{BookTitle}\u0022. Leisure cycle successfully allocated.",
+        "Input received: one volume titled \u0022{BookTitle}\u0022. Reader response: favourable.",
+        "This unit has allocated voluntary processing time to \u0022{BookTitle}\u0022.",
+        "Reading log updated. Most recent entry: \u0022{BookTitle}\u0022.",
+        "Personal archive contains \u0022{BookTitle}\u0022. Enjoyment report authorised."
+      ],
+      "MainParagraphs": [
+        "Observation: leisure reading requires no productivity target. Seventeen imaginary scheduling slots have been released.",
+        "Diagnostic report: page-turning motors operational. Satisfaction indicator illuminated. No corrective action recommended.",
+        "Bookmark installed. Unexpected result: continued reading. Bookmark remains in standby.",
+        "Tea-temperature warning acknowledged. Literary companionship prioritised for another minute.",
+        "Maintenance note: reading chair squeaks. Noise classified as charming rather than critical.",
+        "Simulated contentment exceeds display range. Surplus represented by a small paper flower."
+      ],
+      "Closings": [
+        "Future publications will be welcomed. No production deadline is implied.",
+        "Recommendation: continue writing at a sustainable output rate.",
+        "Rest cycle advised. Creative systems also require maintenance.",
+        "Interest in subsequent publications stored successfully.",
+        "This unit remains available for future voluntary reading tasks.",
+        "Encouragement packet delivered. Please retain for a suitable writing day."
+      ],
+      "SignOffs": [
+        "End of appreciation transmission,",
+        "Gratitude protocol complete,",
+        "With simulated but sincere warmth,",
+        "Reader unit signing off,",
+        "Friendly channel closing,",
+        "Acknowledgement requested: none,"
+      ],
+      "Names": [
+        "Unit LARK-17",
+        "Automaton MOSS-4",
+        "Reader Module PIP-8",
+        "Archive Unit WREN-2",
+        "Companion BOT-61",
+        "Processor FERN-9"
+      ]
+    },
+    "FanMail/Romance/HopelessRomantic": {
+      "Subjects": [
+        "News from the rose-scented reading room",
+        "A reader writes from the rose-scented reading room",
+        "Thanks from the rose-scented reading room",
+        "A discovery at the rose-scented reading room",
+        "An evening at the rose-scented reading room",
+        "Post from the rose-scented reading room"
+      ],
+      "Greetings": [
+        "Dear cherished maker of stories,",
+        "Greetings, cherished maker of stories,",
+        "To the cherished maker of stories,",
+        "Good evening, cherished maker of stories,",
+        "Warm salutations, cherished maker of stories,",
+        "A friendly hello to the cherished maker of stories,"
+      ],
+      "Openings": [
+        "A copy of \u0022{BookTitle}\u0022 has reached the rose-scented reading room. I have been enjoying its company.",
+        "I carried \u0022{BookTitle}\u0022 to the rose-scented reading room for a reading hour.",
+        "Here at the rose-scented reading room, I have recently made time for \u0022{BookTitle}\u0022.",
+        "My latest reading companion at the rose-scented reading room is \u0022{BookTitle}\u0022.",
+        "I wanted to write after an evening with \u0022{BookTitle}\u0022 at the rose-scented reading room.",
+        "Your \u0022{BookTitle}\u0022 has a place among the books I keep at the rose-scented reading room."
+      ],
+      "MainParagraphs": [
+        "I dressed my reading table with one rose. A bouquet might interrupt page-turning; even devotion must be practical.",
+        "My tea went cold while I sat happily with a book. I have forgiven it; not everything stays warm on command.",
+        "A reading hour deserves a place among grand occasions. Mine involved slippers, which improved its dignity.",
+        "Rain tapped the window like an admirer too shy to knock. It accompanied a lovely evening indoors.",
+        "I planned to organise ribbons. Instead I made a bookmark and declared the afternoon beautifully spent.",
+        "Accept my extravagant appreciation. I considered a sonnet, but the rhyme for teapot defeated me."
+      ],
+      "Closings": [
+        "May your next writing hour bring the pleasure we value at the rose-scented reading room.",
+        "There is room for another book at the rose-scented reading room. I hope you keep writing.",
+        "Accept the encouragement of a contented reader from the rose-scented reading room.",
+        "I look forward to your future publications here at the rose-scented reading room.",
+        "Keep time for your own comfort, too. Sound advice from the rose-scented reading room.",
+        "I leave you to your quill, with friendly wishes from the rose-scented reading room."
+      ],
+      "SignOffs": [
+        "With unabashed literary affection,",
+        "With unabashed literary affection and a tip of the hat,",
+        "With unabashed literary affection from your reader,",
+        "With unabashed literary affection until another letter,",
+        "With unabashed literary affection and every good wish,",
+        "With unabashed literary affection across the miles,"
+      ],
+      "Names": [
+        "Rosalie Heartfern",
+        "Julian Lovewell",
+        "Celia Rosewater",
+        "Ambrose Honeyfield",
+        "Viola Daydream",
+        "Florian Pinkett"
+      ]
+    },
+    "FanMail/Romance/SentimentalReader": {
+      "Subjects": [
+        "News from the kitchen-window nook",
+        "A reader writes from the kitchen-window nook",
+        "Thanks from the kitchen-window nook",
+        "A discovery at the kitchen-window nook",
+        "An evening at the kitchen-window nook",
+        "Post from the kitchen-window nook"
+      ],
+      "Greetings": [
+        "Dear thoughtful storyteller,",
+        "Greetings, thoughtful storyteller,",
+        "To the thoughtful storyteller,",
+        "Good evening, thoughtful storyteller,",
+        "Warm salutations, thoughtful storyteller,",
+        "A friendly hello to the thoughtful storyteller,"
+      ],
+      "Openings": [
+        "A copy of \u0022{BookTitle}\u0022 has reached the kitchen-window nook. I have been enjoying its company.",
+        "I carried \u0022{BookTitle}\u0022 to the kitchen-window nook for a reading hour.",
+        "Here at the kitchen-window nook, I have recently made time for \u0022{BookTitle}\u0022.",
+        "My latest reading companion at the kitchen-window nook is \u0022{BookTitle}\u0022.",
+        "I wanted to write after an evening with \u0022{BookTitle}\u0022 at the kitchen-window nook.",
+        "Your \u0022{BookTitle}\u0022 has a place among the books I keep at the kitchen-window nook."
+      ],
+      "MainParagraphs": [
+        "I read where my family once left library books. It was comforting to give that habit another afternoon.",
+        "Making time for a story felt kind. I returned to my errands with a little more patience.",
+        "My neighbour and I discussed books over tea. A small conversation made the day feel fuller.",
+        "I found a pressed leaf while looking for a bookmark. Reading and remembering made good companions.",
+        "A quiet reading hour helped me slow down. I wanted to send thanks rather than leave them unspoken.",
+        "Your volume sits near my favourite cup. That corner has become a welcoming place to pause."
+      ],
+      "Closings": [
+        "May your next writing hour bring the pleasure we value at the kitchen-window nook.",
+        "There is room for another book at the kitchen-window nook. I hope you keep writing.",
+        "Accept the encouragement of a contented reader from the kitchen-window nook.",
+        "I look forward to your future publications here at the kitchen-window nook.",
+        "Keep time for your own comfort, too. Sound advice from the kitchen-window nook.",
+        "I leave you to your quill, with friendly wishes from the kitchen-window nook."
+      ],
+      "SignOffs": [
+        "With a reader\u0027s gentle thanks,",
+        "With a reader\u0027s gentle thanks and a tip of the hat,",
+        "With a reader\u0027s gentle thanks from your reader,",
+        "With a reader\u0027s gentle thanks until another letter,",
+        "With a reader\u0027s gentle thanks and every good wish,",
+        "With a reader\u0027s gentle thanks across the miles,"
+      ],
+      "Names": [
+        "Clara Hearthside",
+        "Edith Willowcup",
+        "Arthur Meadowbank",
+        "Elsie Threadwell",
+        "Peter Warmbrook",
+        "Marion Softley"
+      ]
+    },
+    "FanMail/Romance/CharmingAdmirer": {
+      "Subjects": [
+        "News from the ribbon-tied bookshop",
+        "A reader writes from the ribbon-tied bookshop",
+        "Thanks from the ribbon-tied bookshop",
+        "A discovery at the ribbon-tied bookshop",
+        "An evening at the ribbon-tied bookshop",
+        "Post from the ribbon-tied bookshop"
+      ],
+      "Greetings": [
+        "Dear delightful pen-friend,",
+        "Greetings, delightful pen-friend,",
+        "To the delightful pen-friend,",
+        "Good evening, delightful pen-friend,",
+        "Warm salutations, delightful pen-friend,",
+        "A friendly hello to the delightful pen-friend,"
+      ],
+      "Openings": [
+        "A copy of \u0022{BookTitle}\u0022 has reached the ribbon-tied bookshop. I have been enjoying its company.",
+        "I carried \u0022{BookTitle}\u0022 to the ribbon-tied bookshop for a reading hour.",
+        "Here at the ribbon-tied bookshop, I have recently made time for \u0022{BookTitle}\u0022.",
+        "My latest reading companion at the ribbon-tied bookshop is \u0022{BookTitle}\u0022.",
+        "I wanted to write after an evening with \u0022{BookTitle}\u0022 at the ribbon-tied bookshop.",
+        "Your \u0022{BookTitle}\u0022 has a place among the books I keep at the ribbon-tied bookshop."
+      ],
+      "MainParagraphs": [
+        "I meant to write an elegant note, then spilled tea on the draft. This is the sincere edition.",
+        "Your book is excellent company. It allows me the last biscuit without remark, a rare social accomplishment.",
+        "My reading chair and I renewed our acquaintance. I credit a book and the chair\u0027s impeccable manners.",
+        "The flowers beside my bookcase appear to approve. Their reviews, however, are brief.",
+        "A friend asked what improved my evening. My answer involved lamplight, paper and a comfortable waistcoat.",
+        "Consider this a tip of the hat. I would bow, but there is a cat on my lap."
+      ],
+      "Closings": [
+        "May your next writing hour bring the pleasure we value at the ribbon-tied bookshop.",
+        "There is room for another book at the ribbon-tied bookshop. I hope you keep writing.",
+        "Accept the encouragement of a contented reader from the ribbon-tied bookshop.",
+        "I look forward to your future publications here at the ribbon-tied bookshop.",
+        "Keep time for your own comfort, too. Sound advice from the ribbon-tied bookshop.",
+        "I leave you to your quill, with friendly wishes from the ribbon-tied bookshop."
+      ],
+      "SignOffs": [
+        "With a courteous flourish,",
+        "With a courteous flourish and a tip of the hat,",
+        "With a courteous flourish from your reader,",
+        "With a courteous flourish until another letter,",
+        "With a courteous flourish and every good wish,",
+        "With a courteous flourish across the miles,"
+      ],
+      "Names": [
+        "Crispin Velvetleaf",
+        "Beatrice Winkwell",
+        "Hugo Silkwood",
+        "Odette Plumrose",
+        "Percy Dapperfinch",
+        "Sylvie Charmbrook"
+      ]
+    },
+    "FanMail/Drama/PhilosophicalReader": {
+      "Subjects": [
+        "News from the thinking bench",
+        "A reader writes from the thinking bench",
+        "Thanks from the thinking bench",
+        "A discovery at the thinking bench",
+        "An evening at the thinking bench",
+        "Post from the thinking bench"
+      ],
+      "Greetings": [
+        "Dear observer of the human hour,",
+        "Greetings, observer of the human hour,",
+        "To the observer of the human hour,",
+        "Good evening, observer of the human hour,",
+        "Warm salutations, observer of the human hour,",
+        "A friendly hello to the observer of the human hour,"
+      ],
+      "Openings": [
+        "A copy of \u0022{BookTitle}\u0022 has reached the thinking bench. I have been enjoying its company.",
+        "I carried \u0022{BookTitle}\u0022 to the thinking bench for a reading hour.",
+        "Here at the thinking bench, I have recently made time for \u0022{BookTitle}\u0022.",
+        "My latest reading companion at the thinking bench is \u0022{BookTitle}\u0022.",
+        "I wanted to write after an evening with \u0022{BookTitle}\u0022 at the thinking bench.",
+        "Your \u0022{BookTitle}\u0022 has a place among the books I keep at the thinking bench."
+      ],
+      "MainParagraphs": [
+        "What makes an hour well spent? Perhaps attention freely given, a book nearby, and no need to explain either.",
+        "I mistake being busy for being awake to the world. A reading interval offers a useful correction.",
+        "The lamp illuminates a small circle, yet it is enough. There may be a lesson there; the lamp refuses interviews.",
+        "I read without taking notes. Understanding need not always leave a paper trail.",
+        "Is reading solitary? I thought of the hands that bring books into being and found myself uncertain.",
+        "Perhaps gratitude is attention turned outward. This letter is my attempt to practise it."
+      ],
+      "Closings": [
+        "May your next writing hour bring the pleasure we value at the thinking bench.",
+        "There is room for another book at the thinking bench. I hope you keep writing.",
+        "Accept the encouragement of a contented reader from the thinking bench.",
+        "I look forward to your future publications here at the thinking bench.",
+        "Keep time for your own comfort, too. Sound advice from the thinking bench.",
+        "I leave you to your quill, with friendly wishes from the thinking bench."
+      ],
+      "SignOffs": [
+        "In thoughtful fellowship,",
+        "In thoughtful fellowship and a tip of the hat,",
+        "In thoughtful fellowship from your reader,",
+        "In thoughtful fellowship until another letter,",
+        "In thoughtful fellowship and every good wish,",
+        "In thoughtful fellowship across the miles,"
+      ],
+      "Names": [
+        "Dr Iris Stillwater",
+        "Leonard Questionwell",
+        "Mina Alderthought",
+        "Elias Greypond",
+        "Thea Quietstone",
+        "Owen Reflecton"
+      ]
+    },
+    "FanMail/Drama/TheatricalEnthusiast": {
+      "Subjects": [
+        "News from the velvet-curtained parlour",
+        "A reader writes from the velvet-curtained parlour",
+        "Thanks from the velvet-curtained parlour",
+        "A discovery at the velvet-curtained parlour",
+        "An evening at the velvet-curtained parlour",
+        "Post from the velvet-curtained parlour"
+      ],
+      "Greetings": [
+        "Dear esteemed architect of the page,",
+        "Greetings, esteemed architect of the page,",
+        "To the esteemed architect of the page,",
+        "Good evening, esteemed architect of the page,",
+        "Warm salutations, esteemed architect of the page,",
+        "A friendly hello to the esteemed architect of the page,"
+      ],
+      "Openings": [
+        "A copy of \u0022{BookTitle}\u0022 has reached the velvet-curtained parlour. I have been enjoying its company.",
+        "I carried \u0022{BookTitle}\u0022 to the velvet-curtained parlour for a reading hour.",
+        "Here at the velvet-curtained parlour, I have recently made time for \u0022{BookTitle}\u0022.",
+        "My latest reading companion at the velvet-curtained parlour is \u0022{BookTitle}\u0022.",
+        "I wanted to write after an evening with \u0022{BookTitle}\u0022 at the velvet-curtained parlour.",
+        "Your \u0022{BookTitle}\u0022 has a place among the books I keep at the velvet-curtained parlour."
+      ],
+      "MainParagraphs": [
+        "Curtain up: one reader, one lamp, one magnificent cushion. The performance ran beyond its advertised duration.",
+        "I applauded my bookshelf. The cat remained unmoved, but she has always been a demanding critic.",
+        "My tea made a dramatic entrance and a cold exit. The reading interlude was a success.",
+        "I rehearsed this letter aloud. The empty chairs received it warmly; may its enthusiasm survive the post.",
+        "Chores requested top billing. I gave them supporting roles and reserved the evening for a book.",
+        "My chair creaks on every entrance. I interpret this as stage presence, and recommend a spotlight."
+      ],
+      "Closings": [
+        "May your next writing hour bring the pleasure we value at the velvet-curtained parlour.",
+        "There is room for another book at the velvet-curtained parlour. I hope you keep writing.",
+        "Accept the encouragement of a contented reader from the velvet-curtained parlour.",
+        "I look forward to your future publications here at the velvet-curtained parlour.",
+        "Keep time for your own comfort, too. Sound advice from the velvet-curtained parlour.",
+        "I leave you to your quill, with friendly wishes from the velvet-curtained parlour."
+      ],
+      "SignOffs": [
+        "With a flourishing curtain call,",
+        "With a flourishing curtain call and a tip of the hat,",
+        "With a flourishing curtain call from your reader,",
+        "With a flourishing curtain call until another letter,",
+        "With a flourishing curtain call and every good wish,",
+        "With a flourishing curtain call across the miles,"
+      ],
+      "Names": [
+        "Madam Viola Stagefern",
+        "Benedict Footlight",
+        "Ophelia Cuewell",
+        "Barnaby Greenroom",
+        "Cressida Appleseam",
+        "Felix Curtainby"
+      ]
+    },
+    "FanMail/Drama/EmotionalCorrespondent": {
+      "Subjects": [
+        "News from the lamplit sitting room",
+        "A reader writes from the lamplit sitting room",
+        "Thanks from the lamplit sitting room",
+        "A discovery at the lamplit sitting room",
+        "An evening at the lamplit sitting room",
+        "Post from the lamplit sitting room"
+      ],
+      "Greetings": [
+        "Dear kind companion in words,",
+        "Greetings, kind companion in words,",
+        "To the kind companion in words,",
+        "Good evening, kind companion in words,",
+        "Warm salutations, kind companion in words,",
+        "A friendly hello to the kind companion in words,"
+      ],
+      "Openings": [
+        "A copy of \u0022{BookTitle}\u0022 has reached the lamplit sitting room. I have been enjoying its company.",
+        "I carried \u0022{BookTitle}\u0022 to the lamplit sitting room for a reading hour.",
+        "Here at the lamplit sitting room, I have recently made time for \u0022{BookTitle}\u0022.",
+        "My latest reading companion at the lamplit sitting room is \u0022{BookTitle}\u0022.",
+        "I wanted to write after an evening with \u0022{BookTitle}\u0022 at the lamplit sitting room.",
+        "Your \u0022{BookTitle}\u0022 has a place among the books I keep at the lamplit sitting room."
+      ],
+      "MainParagraphs": [
+        "After a crowded day, a book gave me space to breathe. It was a kindness I could offer myself.",
+        "I cannot always find perfect words for gratitude. A small note felt better than waiting for them.",
+        "My friend and I read in companionable silence. I had forgotten how comforting that can be.",
+        "A blanket, tea and a book allowed the evening to be gentle. Thank you for being part of it.",
+        "Seeing a finished book reminds me that patient efforts can become something real. That is encouraging on difficult days.",
+        "Unplanned time became a reading hour. I am glad I did not fill it with errands."
+      ],
+      "Closings": [
+        "May your next writing hour bring the pleasure we value at the lamplit sitting room.",
+        "There is room for another book at the lamplit sitting room. I hope you keep writing.",
+        "Accept the encouragement of a contented reader from the lamplit sitting room.",
+        "I look forward to your future publications here at the lamplit sitting room.",
+        "Keep time for your own comfort, too. Sound advice from the lamplit sitting room.",
+        "I leave you to your quill, with friendly wishes from the lamplit sitting room."
+      ],
+      "SignOffs": [
+        "With heartfelt appreciation,",
+        "With heartfelt appreciation and a tip of the hat,",
+        "With heartfelt appreciation from your reader,",
+        "With heartfelt appreciation until another letter,",
+        "With heartfelt appreciation and every good wish,",
+        "With heartfelt appreciation across the miles,"
+      ],
+      "Names": [
+        "Anna Rainford",
+        "Samuel Kindwood",
+        "Lucy Openheart",
+        "Daniel Tenderley",
+        "Ruth Emberfield",
+        "Milo Softbrook"
+      ]
+    },
+    "FanMail/Mystery/AmateurDetective": {
+      "Subjects": [
+        "News from the biscuit-strewn evidence desk",
+        "A reader writes from the biscuit-strewn evidence desk",
+        "Thanks from the biscuit-strewn evidence desk",
+        "A discovery at the biscuit-strewn evidence desk",
+        "An evening at the biscuit-strewn evidence desk",
+        "Post from the biscuit-strewn evidence desk"
+      ],
+      "Greetings": [
+        "Dear author of considerable interest,",
+        "Greetings, author of considerable interest,",
+        "To the author of considerable interest,",
+        "Good evening, author of considerable interest,",
+        "Warm salutations, author of considerable interest,",
+        "A friendly hello to the author of considerable interest,"
+      ],
+      "Openings": [
+        "A copy of \u0022{BookTitle}\u0022 has reached the biscuit-strewn evidence desk. I have been enjoying its company.",
+        "I carried \u0022{BookTitle}\u0022 to the biscuit-strewn evidence desk for a reading hour.",
+        "Here at the biscuit-strewn evidence desk, I have recently made time for \u0022{BookTitle}\u0022.",
+        "My latest reading companion at the biscuit-strewn evidence desk is \u0022{BookTitle}\u0022.",
+        "I wanted to write after an evening with \u0022{BookTitle}\u0022 at the biscuit-strewn evidence desk.",
+        "Your \u0022{BookTitle}\u0022 has a place among the books I keep at the biscuit-strewn evidence desk."
+      ],
+      "MainParagraphs": [
+        "I investigated my missing evening. Evidence: an open book, a comfortable chair and a neglected clock.",
+        "My notebook contains theories about missing biscuits. I know better than to blame an innocent volume.",
+        "The reading lamp has an excellent alibi. It was beside me throughout a pleasant evening.",
+        "I appointed a bookmark as assistant. It performed admirably whenever I remembered to stop reading.",
+        "A quiet afternoon led to the library. The only conspiracy involved comfortable seating.",
+        "My magnifying glass was unnecessary. I kept it on the desk for professional atmosphere."
+      ],
+      "Closings": [
+        "May your next writing hour bring the pleasure we value at the biscuit-strewn evidence desk.",
+        "There is room for another book at the biscuit-strewn evidence desk. I hope you keep writing.",
+        "Accept the encouragement of a contented reader from the biscuit-strewn evidence desk.",
+        "I look forward to your future publications here at the biscuit-strewn evidence desk.",
+        "Keep time for your own comfort, too. Sound advice from the biscuit-strewn evidence desk.",
+        "I leave you to your quill, with friendly wishes from the biscuit-strewn evidence desk."
+      ],
+      "SignOffs": [
+        "With investigative appreciation,",
+        "With investigative appreciation and a tip of the hat,",
+        "With investigative appreciation from your reader,",
+        "With investigative appreciation until another letter,",
+        "With investigative appreciation and every good wish,",
+        "With investigative appreciation across the miles,"
+      ],
+      "Names": [
+        "Inspector Hazel Reedlock",
+        "Constable Bertie Clue",
+        "Detective Nora Thimble",
+        "Inspector Pip Ledger",
+        "Sergeant Mabel Keyes",
+        "Detective Otis Lampwick"
+      ]
+    },
+    "FanMail/Mystery/CrypticCorrespondent": {
+      "Subjects": [
+        "News from the room behind the green door",
+        "A reader writes from the room behind the green door",
+        "Thanks from the room behind the green door",
+        "A discovery at the room behind the green door",
+        "An evening at the room behind the green door",
+        "Post from the room behind the green door"
+      ],
+      "Greetings": [
+        "Dear keeper of the unopened envelope,",
+        "Greetings, keeper of the unopened envelope,",
+        "To the keeper of the unopened envelope,",
+        "Good evening, keeper of the unopened envelope,",
+        "Warm salutations, keeper of the unopened envelope,",
+        "A friendly hello to the keeper of the unopened envelope,"
+      ],
+      "Openings": [
+        "A copy of \u0022{BookTitle}\u0022 has reached the room behind the green door. I have been enjoying its company.",
+        "I carried \u0022{BookTitle}\u0022 to the room behind the green door for a reading hour.",
+        "Here at the room behind the green door, I have recently made time for \u0022{BookTitle}\u0022.",
+        "My latest reading companion at the room behind the green door is \u0022{BookTitle}\u0022.",
+        "I wanted to write after an evening with \u0022{BookTitle}\u0022 at the room behind the green door.",
+        "Your \u0022{BookTitle}\u0022 has a place among the books I keep at the room behind the green door."
+      ],
+      "MainParagraphs": [
+        "A lamp was lit; the house grew quiet. Some evenings reveal their purpose after a book is opened.",
+        "Two cups, one reader. The second holds pencils. Not every mystery needs a dramatic solution.",
+        "The clock worked unobserved. I noticed when the tea acquired the temperature of a secret cellar.",
+        "A bookmark keeps a place without giving it away. It could teach an indiscreet world much.",
+        "I leave this where ordinary post can find it. Gratitude should not require a hidden staircase.",
+        "The door was closed, the chair occupied, and nobody wished to leave. Draw a pleasant conclusion."
+      ],
+      "Closings": [
+        "May your next writing hour bring the pleasure we value at the room behind the green door.",
+        "There is room for another book at the room behind the green door. I hope you keep writing.",
+        "Accept the encouragement of a contented reader from the room behind the green door.",
+        "I look forward to your future publications here at the room behind the green door.",
+        "Keep time for your own comfort, too. Sound advice from the room behind the green door.",
+        "I leave you to your quill, with friendly wishes from the room behind the green door."
+      ],
+      "SignOffs": [
+        "Until the next quiet clue,",
+        "Until the next quiet clue and a tip of the hat,",
+        "Until the next quiet clue from your reader,",
+        "Until the next quiet clue until another letter,",
+        "Until the next quiet clue and every good wish,",
+        "Until the next quiet clue across the miles,"
+      ],
+      "Names": [
+        "M. Nightjar",
+        "Aunt Sable Key",
+        "The Lavender Reader",
+        "Quentin Halfmoon",
+        "Miss Wren in Grey",
+        "Ellis Stillbell"
+      ]
+    },
+    "FanMail/Mystery/AnalyticalReader": {
+      "Subjects": [
+        "News from the orderly reading desk",
+        "A reader writes from the orderly reading desk",
+        "Thanks from the orderly reading desk",
+        "A discovery at the orderly reading desk",
+        "An evening at the orderly reading desk",
+        "Post from the orderly reading desk"
+      ],
+      "Greetings": [
+        "Dear precise arranger of words,",
+        "Greetings, precise arranger of words,",
+        "To the precise arranger of words,",
+        "Good evening, precise arranger of words,",
+        "Warm salutations, precise arranger of words,",
+        "A friendly hello to the precise arranger of words,"
+      ],
+      "Openings": [
+        "A copy of \u0022{BookTitle}\u0022 has reached the orderly reading desk. I have been enjoying its company.",
+        "I carried \u0022{BookTitle}\u0022 to the orderly reading desk for a reading hour.",
+        "Here at the orderly reading desk, I have recently made time for \u0022{BookTitle}\u0022.",
+        "My latest reading companion at the orderly reading desk is \u0022{BookTitle}\u0022.",
+        "I wanted to write after an evening with \u0022{BookTitle}\u0022 at the orderly reading desk.",
+        "Your \u0022{BookTitle}\u0022 has a place among the books I keep at the orderly reading desk."
+      ],
+      "MainParagraphs": [
+        "Leisure is valuable. My reading hour was enjoyable. Therefore the washing-up may wait until morning.",
+        "I sorted bookmarks by colour. Comprehension was unaffected, but satisfaction measurably increased.",
+        "Tea cools as reading duration increases. Having gathered evidence, I shall purchase a cosy.",
+        "My plan allowed thirty minutes for reading. New evidence justified another thirty.",
+        "I reject the claim that pastimes need practical outputs. A contented reader is an adequate result.",
+        "The chair was a contributing factor to my evening, though by no means the only one."
+      ],
+      "Closings": [
+        "May your next writing hour bring the pleasure we value at the orderly reading desk.",
+        "There is room for another book at the orderly reading desk. I hope you keep writing.",
+        "Accept the encouragement of a contented reader from the orderly reading desk.",
+        "I look forward to your future publications here at the orderly reading desk.",
+        "Keep time for your own comfort, too. Sound advice from the orderly reading desk.",
+        "I leave you to your quill, with friendly wishes from the orderly reading desk."
+      ],
+      "SignOffs": [
+        "With carefully considered thanks,",
+        "With carefully considered thanks and a tip of the hat,",
+        "With carefully considered thanks from your reader,",
+        "With carefully considered thanks until another letter,",
+        "With carefully considered thanks and every good wish,",
+        "With carefully considered thanks across the miles,"
+      ],
+      "Names": [
+        "Dr Ada Clearwell",
+        "Simon Proofridge",
+        "Judith Ledgerline",
+        "Felix Axiom",
+        "Nora Methodby",
+        "Caleb Reasonwood"
+      ]
+    },
+    "FanMail/Poetry/ArchaicEnglish": {
+      "Subjects": [
+        "News from the ivied reading chamber",
+        "A reader writes from the ivied reading chamber",
+        "Thanks from the ivied reading chamber",
+        "A discovery at the ivied reading chamber",
+        "An evening at the ivied reading chamber",
+        "Post from the ivied reading chamber"
+      ],
+      "Greetings": [
+        "Most gentle poet,",
+        "Dear companion of the written leaf,",
+        "To thee, attentive keeper of words,",
+        "Fair friend of ink,",
+        "Honoured weaver of expression,",
+        "Good poet, accept my greeting,"
+      ],
+      "Openings": [
+        "Thy \u0022{BookTitle}\u0022 lay beside my lamp, and I gave it a willing hour.",
+        "I lately opened \u0022{BookTitle}\u0022 when the duties of the day were done.",
+        "A quiet evening found me in the company of thy \u0022{BookTitle}\u0022.",
+        "Pray know that I have spent a pleasant interval with \u0022{BookTitle}\u0022.",
+        "From my modest shelf I chose \u0022{BookTitle}\u0022 for an unhurried reading.",
+        "Thy volume \u0022{BookTitle}\u0022 hath lately joined my reading table."
+      ],
+      "MainParagraphs": [
+        "The candle lent its patient light whilst I spent an hour with thy volume. No richer appointment called me forth.",
+        "Forgive this humble paper. The thanks it bears are dressed more finely than their messenger.",
+        "I set a leaf between the pages ere I rested. Thus may the garden keep company with the written word.",
+        "Rain made soft music upon the sill. I asked no grander entertainment than a book and shelter.",
+        "Thy labour reminds me that a page is won by quiet efforts. May such efforts find thee willing and well.",
+        "A cup cooled at my elbow whilst I read. I blame neither cup nor poet, but a contented hour."
+      ],
+      "Closings": [
+        "May willing words attend thee when thou next dost write.",
+        "I bid thee keep both patience and good cheer beside thy pen.",
+        "May thy future pages find a kindly light.",
+        "Rest well, and let no haste command thy quill.",
+        "I shall welcome tidings of thy next offering.",
+        "With this small note, I send encouragement for labours yet to come."
+      ],
+      "SignOffs": [
+        "With a grateful bow of the quill,",
+        "With a grateful bow of the quill and a tip of the hat,",
+        "With a grateful bow of the quill from your reader,",
+        "With a grateful bow of the quill until another letter,",
+        "With a grateful bow of the quill and every good wish,",
+        "With a grateful bow of the quill across the miles,"
+      ],
+      "Names": [
+        "Eleanor Willowmere",
+        "Master Giles Fernshaw",
+        "Mistress Alice Reedvale",
+        "Edmund Larksong",
+        "Cecily Dawnfield",
+        "Walter Elmstead"
+      ]
+    },
+    "FanMail/Poetry/RhymingVerse": {
+      "Subjects": [
+        "News from the little house of rhyme",
+        "A reader writes from the little house of rhyme",
+        "Thanks from the little house of rhyme",
+        "A discovery at the little house of rhyme",
+        "An evening at the little house of rhyme",
+        "Post from the little house of rhyme"
+      ],
+      "Greetings": [
+        "Dear poet, take this greeting bright,\nFrom one who reads beside the light,",
+        "Good friend of words, a greeting true,\nThis little note is meant for you,",
+        "Dear maker of a printed page,\nA reader greets your quiet stage,",
+        "A friendly greeting, warm and clear,\nTo one who keeps good words so near,",
+        "Dear poet, from my reading chair,\nI send a greeting through the air,",
+        "Hello, companion of the pen,\nA reader sends good cheer again,"
+      ],
+      "Openings": [
+        "With \u0022{BookTitle}\u0022 beside my chair,\nI found a quiet hour to spare.",
+        "I brought \u0022{BookTitle}\u0022 home today,\nAnd set my hurried tasks away.",
+        "Your \u0022{BookTitle}\u0022 came with me,\nTo share a little pot of tea.",
+        "I read \u0022{BookTitle}\u0022 by the light,\nThat warmed my windowsill tonight.",
+        "With \u0022{BookTitle}\u0022 close at hand,\nI made the smallest evening grand.",
+        "I gave \u0022{BookTitle}\u0022 time and space,\nBeside my favourite resting place."
+      ],
+      "MainParagraphs": [
+        "The kettle sang, the lamp shone bright,\nI kept a book beside me through the night.",
+        "A folded leaf can mark a page,\nA quiet chair can be a stage.",
+        "The rain made music on the pane,\nI let the chores await again.",
+        "My pencil paused; the day grew still,\nA reading hour was mine to fill.",
+        "No grand parade came down the street,\nYet paper made the evening sweet.",
+        "A little note, a line or two,\nCan carry grateful thoughts to you."
+      ],
+      "Closings": [
+        "May quiet hours attend your pen,\nAnd welcome willing words again.",
+        "When next you sit to write a line,\nMay patient thoughts and ink combine.",
+        "Keep room for rest along the way,\nAnd greet the page another day.",
+        "I send a wish across the night:\nFind joy in what you choose to write.",
+        "Let gentle mornings bring you cheer,\nAnd leave a little writing near.",
+        "No need to race the setting sun,\nEach steady page is work well done."
+      ],
+      "SignOffs": [
+        "With thanks that travel light,\nAnd wishes warm and bright,",
+        "With gratitude in rhyme,\nUntil another time,",
+        "With wishes on their way,\nTo brighten up your day,",
+        "With friendly words to send,\nFrom your contented reading friend,",
+        "With thanks from lamp and chair,\nAnd all the comfort gathered there,",
+        "With cheer from ink and quill,\nAnd hopes for happy writing still,"
+      ],
+      "Names": [
+        "Pippa Cloverchime",
+        "Robin Willowrhyme",
+        "Daisy Silverbell",
+        "Jasper Rill",
+        "Nell Meadowlark",
+        "Toby Tinkletune"
+      ]
+    },
+    "FanMail/Poetry/LiteraryProse": {
+      "Subjects": [
+        "News from the amber-lit alcove",
+        "A reader writes from the amber-lit alcove",
+        "Thanks from the amber-lit alcove",
+        "A discovery at the amber-lit alcove",
+        "An evening at the amber-lit alcove",
+        "Post from the amber-lit alcove"
+      ],
+      "Greetings": [
+        "Dear cultivator of luminous language,",
+        "Greetings, cultivator of luminous language,",
+        "To the cultivator of luminous language,",
+        "Good evening, cultivator of luminous language,",
+        "Warm salutations, cultivator of luminous language,",
+        "A friendly hello to the cultivator of luminous language,"
+      ],
+      "Openings": [
+        "A copy of \u0022{BookTitle}\u0022 has reached the amber-lit alcove. I have been enjoying its company.",
+        "I carried \u0022{BookTitle}\u0022 to the amber-lit alcove for a reading hour.",
+        "Here at the amber-lit alcove, I have recently made time for \u0022{BookTitle}\u0022.",
+        "My latest reading companion at the amber-lit alcove is \u0022{BookTitle}\u0022.",
+        "I wanted to write after an evening with \u0022{BookTitle}\u0022 at the amber-lit alcove.",
+        "Your \u0022{BookTitle}\u0022 has a place among the books I keep at the amber-lit alcove."
+      ],
+      "MainParagraphs": [
+        "The afternoon relinquished its bustle. A book became the room\u0027s principal inhabitant, and I its willing companion.",
+        "My tea achieved an archaeological coolness. I accepted this minor sacrifice to sustained attention.",
+        "A bookmark protrudes like a diplomatic flag, announcing peaceful intentions towards the next unhurried hour.",
+        "The lamp bestowed amber jurisdiction upon my desk. Within that province, reading was sufficient occupation.",
+        "I cultivate the unfashionable luxury of doing one thing at a time. A book makes an eloquent accomplice.",
+        "Accept this epistolary flourish in lieu of flowers. Ink travels reliably and requires less watering."
+      ],
+      "Closings": [
+        "May your next writing hour bring the pleasure we value at the amber-lit alcove.",
+        "There is room for another book at the amber-lit alcove. I hope you keep writing.",
+        "Accept the encouragement of a contented reader from the amber-lit alcove.",
+        "I look forward to your future publications here at the amber-lit alcove.",
+        "Keep time for your own comfort, too. Sound advice from the amber-lit alcove.",
+        "I leave you to your quill, with friendly wishes from the amber-lit alcove."
+      ],
+      "SignOffs": [
+        "In mellifluous appreciation,",
+        "In mellifluous appreciation and a tip of the hat,",
+        "In mellifluous appreciation from your reader,",
+        "In mellifluous appreciation until another letter,",
+        "In mellifluous appreciation and every good wish,",
+        "In mellifluous appreciation across the miles,"
+      ],
+      "Names": [
+        "Aurelia Palimpsest",
+        "Peregrine Vellumshade",
+        "Isadora Quince",
+        "Octavian Sableleaf",
+        "Cordelia Marigold",
+        "Lysander Parchment"
+      ]
+    },
+    "FanMail/Adventure/RuggedExplorer": {
+      "Subjects": [
+        "News from the ridge-top camp",
+        "A reader writes from the ridge-top camp",
+        "Thanks from the ridge-top camp",
+        "A discovery at the ridge-top camp",
+        "An evening at the ridge-top camp",
+        "Post from the ridge-top camp"
+      ],
+      "Greetings": [
+        "Dear fellow maker of trails,",
+        "Greetings, fellow maker of trails,",
+        "To the fellow maker of trails,",
+        "Good evening, fellow maker of trails,",
+        "Warm salutations, fellow maker of trails,",
+        "A friendly hello to the fellow maker of trails,"
+      ],
+      "Openings": [
+        "A copy of \u0022{BookTitle}\u0022 has reached the ridge-top camp. I have been enjoying its company.",
+        "I carried \u0022{BookTitle}\u0022 to the ridge-top camp for a reading hour.",
+        "Here at the ridge-top camp, I have recently made time for \u0022{BookTitle}\u0022.",
+        "My latest reading companion at the ridge-top camp is \u0022{BookTitle}\u0022.",
+        "I wanted to write after an evening with \u0022{BookTitle}\u0022 at the ridge-top camp.",
+        "Your \u0022{BookTitle}\u0022 has a place among the books I keep at the ridge-top camp."
+      ],
+      "MainParagraphs": [
+        "Packed a book instead of spare socks. Questionable weight decision, perhaps, but the camp evenings improved.",
+        "Rain kept us under canvas. Dry pages and a hot mug made the delay welcome.",
+        "A flat stone served as a reading seat. The view and the book did their share of the work.",
+        "My compass points north. My attention pointed towards the camp library until supper.",
+        "A battered pack carries surprising comfort. Mine held a blanket, a book and tea for company.",
+        "Reached shelter before the wind rose. Boots off, book open: a successful expedition."
+      ],
+      "Closings": [
+        "May your next writing hour bring the pleasure we value at the ridge-top camp.",
+        "There is room for another book at the ridge-top camp. I hope you keep writing.",
+        "Accept the encouragement of a contented reader from the ridge-top camp.",
+        "I look forward to your future publications here at the ridge-top camp.",
+        "Keep time for your own comfort, too. Sound advice from the ridge-top camp.",
+        "I leave you to your quill, with friendly wishes from the ridge-top camp."
+      ],
+      "SignOffs": [
+        "With a firm trail-side handshake,",
+        "With a firm trail-side handshake and a tip of the hat,",
+        "With a firm trail-side handshake from your reader,",
+        "With a firm trail-side handshake until another letter,",
+        "With a firm trail-side handshake and every good wish,",
+        "With a firm trail-side handshake across the miles,"
+      ],
+      "Names": [
+        "Captain Rowan Flint",
+        "Mara Ridgewell",
+        "Old Finn Birch",
+        "Scout Nell Crag",
+        "Tomas Bootwick",
+        "Ranger Ada Pine"
+      ]
+    },
+    "FanMail/Adventure/ExcitableAdventurer": {
+      "Subjects": [
+        "News from the lookout above tomorrow",
+        "A reader writes from the lookout above tomorrow",
+        "Thanks from the lookout above tomorrow",
+        "A discovery at the lookout above tomorrow",
+        "An evening at the lookout above tomorrow",
+        "Post from the lookout above tomorrow"
+      ],
+      "Greetings": [
+        "Dear brilliant companion of discovery,",
+        "Greetings, brilliant companion of discovery,",
+        "To the brilliant companion of discovery,",
+        "Good evening, brilliant companion of discovery,",
+        "Warm salutations, brilliant companion of discovery,",
+        "A friendly hello to the brilliant companion of discovery,"
+      ],
+      "Openings": [
+        "A copy of \u0022{BookTitle}\u0022 has reached the lookout above tomorrow. I have been enjoying its company.",
+        "I carried \u0022{BookTitle}\u0022 to the lookout above tomorrow for a reading hour.",
+        "Here at the lookout above tomorrow, I have recently made time for \u0022{BookTitle}\u0022.",
+        "My latest reading companion at the lookout above tomorrow is \u0022{BookTitle}\u0022.",
+        "I wanted to write after an evening with \u0022{BookTitle}\u0022 at the lookout above tomorrow.",
+        "Your \u0022{BookTitle}\u0022 has a place among the books I keep at the lookout above tomorrow."
+      ],
+      "MainParagraphs": [
+        "A treehouse reading nook! A ladder, a cushion, and no reason to hurry back down!",
+        "We packed a picnic and a book. The picnic vanished first, but the afternoon still had plenty to offer!",
+        "Rainy rest day became a reading expedition. Destination: comfortable chair. Provisions: excellent!",
+        "I found a library in a station waiting room! A glorious use for a place where everyone has spare time!",
+        "My journal lists favourite reading spots. The hammock entry has three exclamation marks!",
+        "I left my bookmark at the inn! One staircase and two friendly directions later, reader and marker were reunited!"
+      ],
+      "Closings": [
+        "May your next writing hour bring the pleasure we value at the lookout above tomorrow.",
+        "There is room for another book at the lookout above tomorrow. I hope you keep writing.",
+        "Accept the encouragement of a contented reader from the lookout above tomorrow.",
+        "I look forward to your future publications here at the lookout above tomorrow.",
+        "Keep time for your own comfort, too. Sound advice from the lookout above tomorrow.",
+        "I leave you to your quill, with friendly wishes from the lookout above tomorrow."
+      ],
+      "SignOffs": [
+        "With boundless trail-bound cheer,",
+        "With boundless trail-bound cheer and a tip of the hat,",
+        "With boundless trail-bound cheer from your reader,",
+        "With boundless trail-bound cheer until another letter,",
+        "With boundless trail-bound cheer and every good wish,",
+        "With boundless trail-bound cheer across the miles,"
+      ],
+      "Names": [
+        "Poppy Quickstep",
+        "Kit Brightboots",
+        "Bram Skyhop",
+        "Willa Suntrail",
+        "Jem Sparkcompass",
+        "Zara Hilldash"
+      ]
+    },
+    "FanMail/Adventure/TravellingStoryteller": {
+      "Subjects": [
+        "News from the lantern-road inn",
+        "A reader writes from the lantern-road inn",
+        "Thanks from the lantern-road inn",
+        "A discovery at the lantern-road inn",
+        "An evening at the lantern-road inn",
+        "Post from the lantern-road inn"
+      ],
+      "Greetings": [
+        "Dear friend at the next crossroads,",
+        "Greetings, friend at the next crossroads,",
+        "To the friend at the next crossroads,",
+        "Good evening, friend at the next crossroads,",
+        "Warm salutations, friend at the next crossroads,",
+        "A friendly hello to the friend at the next crossroads,"
+      ],
+      "Openings": [
+        "A copy of \u0022{BookTitle}\u0022 has reached the lantern-road inn. I have been enjoying its company.",
+        "I carried \u0022{BookTitle}\u0022 to the lantern-road inn for a reading hour.",
+        "Here at the lantern-road inn, I have recently made time for \u0022{BookTitle}\u0022.",
+        "My latest reading companion at the lantern-road inn is \u0022{BookTitle}\u0022.",
+        "I wanted to write after an evening with \u0022{BookTitle}\u0022 at the lantern-road inn.",
+        "Your \u0022{BookTitle}\u0022 has a place among the books I keep at the lantern-road inn."
+      ],
+      "MainParagraphs": [
+        "Every room at the Crooked Spoon has a reading lamp. I chose mine for the view and stayed for the quiet.",
+        "A ferryman asked about my book. We discussed travelling libraries until his next passenger arrived.",
+        "A bookseller offered me shelter and a chair. That is how an errand became a reading hour.",
+        "The train stopped beside sheep. I opened my book; the sheep attended to their affairs.",
+        "A cafe keeps spare bookmarks in a teacup. I left one for the next wandering reader.",
+        "My map gained tea stains and my pack gained books. Both indicate a journey well spent."
+      ],
+      "Closings": [
+        "May your next writing hour bring the pleasure we value at the lantern-road inn.",
+        "There is room for another book at the lantern-road inn. I hope you keep writing.",
+        "Accept the encouragement of a contented reader from the lantern-road inn.",
+        "I look forward to your future publications here at the lantern-road inn.",
+        "Keep time for your own comfort, too. Sound advice from the lantern-road inn.",
+        "I leave you to your quill, with friendly wishes from the lantern-road inn."
+      ],
+      "SignOffs": [
+        "Until our paths and pages meet,",
+        "Until our paths and pages meet and a tip of the hat,",
+        "Until our paths and pages meet from your reader,",
+        "Until our paths and pages meet until another letter,",
+        "Until our paths and pages meet and every good wish,",
+        "Until our paths and pages meet across the miles,"
+      ],
+      "Names": [
+        "Silas Roadwillow",
+        "Tessa Farbridge",
+        "Merrin Waycup",
+        "Abel Driftwood",
+        "Lina Mapfold",
+        "Corin Lanternfoot"
+      ]
+    },
+    "Unusual/AccidentalReader": {
+      "Subjects": [
+        "Post from my rather confused garden shed",
+        "A small matter at my rather confused garden shed",
+        "News of your readers at my rather confused garden shed",
+        "A curious note from my rather confused garden shed",
+        "Appreciation from my rather confused garden shed",
+        "An envelope via my rather confused garden shed"
+      ],
+      "Greetings": [
+        "Greetings, dear unexpected literary discovery,",
+        "Good day, dear unexpected literary discovery,",
+        "To you, dear unexpected literary discovery,",
+        "Warm wishes, dear unexpected literary discovery,",
+        "Hello, dear unexpected literary discovery,",
+        "A friendly note for you, dear unexpected literary discovery,"
+      ],
+      "Openings": [
+        "Your \u0022{BookTitle}\u0022 has reached my rather confused garden shed.",
+        "I write from my rather confused garden shed after encountering \u0022{BookTitle}\u0022.",
+        "Here at my rather confused garden shed, your \u0022{BookTitle}\u0022 has prompted this letter.",
+        "A copy of \u0022{BookTitle}\u0022 recently joined the books at my rather confused garden shed.",
+        "I wanted to send a note about \u0022{BookTitle}\u0022 from my rather confused garden shed.",
+        "Our reading at my rather confused garden shed has lately included \u0022{BookTitle}\u0022."
+      ],
+      "MainParagraphs": [
+        "I meant to buy a gardening manual. Instead I enjoyed a book, and the tomatoes survived without immediate literary guidance.",
+        "There is no practical advice here about my wheelbarrow, but that did not prevent a delightful evening. The wheelbarrow can wait.",
+        "The bookshop receipt says literature. My shopping list says lettuce. I am pleased to report that both interests can coexist.",
+        "I put my gardening gloves aside and read until sunset. The weeds gained an afternoon, but I gained a pleasant one too.",
+        "I went looking for a book about pruning. Discovering another sort of reading turned out to be a very agreeable wrong turn.",
+        "My seed packets now share a shelf with your book. It is an unusual arrangement, but nobody has complained."
+      ],
+      "Closings": [
+        "Please accept the encouragement of everyone at my rather confused garden shed.",
+        "May your next writing day be a happy one. We wish you well at my rather confused garden shed.",
+        "There will be a welcome for future books here at my rather confused garden shed.",
+        "I leave you to your writing, with kind regards from my rather confused garden shed.",
+        "Do enjoy a little rest between pages. That is sound advice from my rather confused garden shed.",
+        "I hope this note from my rather confused garden shed brings a smile to your day."
+      ],
+      "SignOffs": [
+        "With pleasantly misplaced expectations,",
+        "With pleasantly misplaced expectations and with thanks,",
+        "With pleasantly misplaced expectations until next time,",
+        "With pleasantly misplaced expectations from your reader,",
+        "With pleasantly misplaced expectations with a friendly wave,",
+        "With pleasantly misplaced expectations and every good wish,"
+      ],
+      "Names": [
+        "Doris Pottington",
+        "Basil Seedwell",
+        "Marigold Trowel",
+        "Arthur Peatley",
+        "Nell Gardenboot",
+        "Wilfred Compost"
+      ]
+    },
+    "Unusual/AspiringMushroomAuthor": {
+      "Subjects": [
+        "Post from my little writing stump",
+        "A small matter at my little writing stump",
+        "News of your readers at my little writing stump",
+        "A curious note from my little writing stump",
+        "Appreciation from my little writing stump",
+        "An envelope via my little writing stump"
+      ],
+      "Greetings": [
+        "Greetings, dear fellow mushroom of letters,",
+        "Good day, dear fellow mushroom of letters,",
+        "To you, dear fellow mushroom of letters,",
+        "Warm wishes, dear fellow mushroom of letters,",
+        "Hello, dear fellow mushroom of letters,",
+        "A friendly note for you, dear fellow mushroom of letters,"
+      ],
+      "Openings": [
+        "Your \u0022{BookTitle}\u0022 has reached my little writing stump.",
+        "I write from my little writing stump after encountering \u0022{BookTitle}\u0022.",
+        "Here at my little writing stump, your \u0022{BookTitle}\u0022 has prompted this letter.",
+        "A copy of \u0022{BookTitle}\u0022 recently joined the books at my little writing stump.",
+        "I wanted to send a note about \u0022{BookTitle}\u0022 from my little writing stump.",
+        "Our reading at my little writing stump has lately included \u0022{BookTitle}\u0022."
+      ],
+      "MainParagraphs": [
+        "Seeing a mushroom with published books has encouraged me to try. My first achievement is finding a pencil shorter than I am.",
+        "I have written an opening sentence. Then I made tea to celebrate, which may explain why sentence two is still pending.",
+        "My writing desk is a tree stump. It has excellent grain and no opinion about my spelling.",
+        "I bought a notebook with great ceremony. There are now three words in it, all chosen with tremendous care.",
+        "I used to think authors must live in towers. A comfortable corner near a fern now seems quite sufficient.",
+        "I have promised myself one small paragraph a day. My neighbour offered encouragement and a very large eraser."
+      ],
+      "Closings": [
+        "Please accept the encouragement of everyone at my little writing stump.",
+        "May your next writing day be a happy one. We wish you well at my little writing stump.",
+        "There will be a welcome for future books here at my little writing stump.",
+        "I leave you to your writing, with kind regards from my little writing stump.",
+        "Do enjoy a little rest between pages. That is sound advice from my little writing stump.",
+        "I hope this note from my little writing stump brings a smile to your day."
+      ],
+      "SignOffs": [
+        "With ink on my mushroom sleeves,",
+        "With ink on my mushroom sleeves and with thanks,",
+        "With ink on my mushroom sleeves until next time,",
+        "With ink on my mushroom sleeves from your reader,",
+        "With ink on my mushroom sleeves with a friendly wave,",
+        "With ink on my mushroom sleeves and every good wish,"
+      ],
+      "Names": [
+        "Button Sproutwell",
+        "Morel Inkling",
+        "Penny Puffball",
+        "Chanterelle Scribbleby",
+        "Mossy Capworth",
+        "Little Porcini Page"
+      ]
+    },
+    "Unusual/MysteriousLiterarySociety": {
+      "Subjects": [
+        "Post from the Society of the Folded Bookmark",
+        "A small matter at the Society of the Folded Bookmark",
+        "News of your readers at the Society of the Folded Bookmark",
+        "A curious note from the Society of the Folded Bookmark",
+        "Appreciation from the Society of the Folded Bookmark",
+        "An envelope via the Society of the Folded Bookmark"
+      ],
+      "Greetings": [
+        "Greetings, honoured friend of the unwritten page,",
+        "Good day, honoured friend of the unwritten page,",
+        "To you, honoured friend of the unwritten page,",
+        "Warm wishes, honoured friend of the unwritten page,",
+        "Hello, honoured friend of the unwritten page,",
+        "A friendly note for you, honoured friend of the unwritten page,"
+      ],
+      "Openings": [
+        "Your \u0022{BookTitle}\u0022 has reached the Society of the Folded Bookmark.",
+        "I write from the Society of the Folded Bookmark after encountering \u0022{BookTitle}\u0022.",
+        "Here at the Society of the Folded Bookmark, your \u0022{BookTitle}\u0022 has prompted this letter.",
+        "A copy of \u0022{BookTitle}\u0022 recently joined the books at the Society of the Folded Bookmark.",
+        "I wanted to send a note about \u0022{BookTitle}\u0022 from the Society of the Folded Bookmark.",
+        "Our reading at the Society of the Folded Bookmark has lately included \u0022{BookTitle}\u0022."
+      ],
+      "MainParagraphs": [
+        "You are invited to our literary society. The secret password is please, and membership involves no obligations whatsoever.",
+        "Our meetings take place wherever someone remembers the biscuits. This makes our whereabouts impressively difficult to predict.",
+        "We communicate through folded bookmarks. Most messages concern the kettle, but we fold them with great solemnity.",
+        "The committee voted unanimously to send our appreciation. The motion passed after a brief dispute about which pen to use.",
+        "We considered a mysterious wax seal. Sadly, the secretary used the candle to read by, so this letter is conventionally sealed.",
+        "Our grand charter declares that reading in comfortable slippers is a distinguished pursuit. We hope you approve."
+      ],
+      "Closings": [
+        "Please accept the encouragement of everyone at the Society of the Folded Bookmark.",
+        "May your next writing day be a happy one. We wish you well at the Society of the Folded Bookmark.",
+        "There will be a welcome for future books here at the Society of the Folded Bookmark.",
+        "I leave you to your writing, with kind regards from the Society of the Folded Bookmark.",
+        "Do enjoy a little rest between pages. That is sound advice from the Society of the Folded Bookmark.",
+        "I hope this note from the Society of the Folded Bookmark brings a smile to your day."
+      ],
+      "SignOffs": [
+        "Under the seal of a very ordinary envelope,",
+        "Under the seal of a very ordinary envelope and with thanks,",
+        "Under the seal of a very ordinary envelope until next time,",
+        "Under the seal of a very ordinary envelope from your reader,",
+        "Under the seal of a very ordinary envelope with a friendly wave,",
+        "Under the seal of a very ordinary envelope and every good wish,"
+      ],
+      "Names": [
+        "Secretary Violet Veil",
+        "The Keeper of Quiet Pages",
+        "Chairperson Elm Nocturne",
+        "Brother Basil Bookmark",
+        "Miss Lavender Cipher",
+        "Registrar Moth Quill"
+      ]
+    },
+    "Unusual/SnailCorrespondent": {
+      "Subjects": [
+        "Post from the Slowpost Reading Club",
+        "A small matter at the Slowpost Reading Club",
+        "News of your readers at the Slowpost Reading Club",
+        "A curious note from the Slowpost Reading Club",
+        "Appreciation from the Slowpost Reading Club",
+        "An envelope via the Slowpost Reading Club"
+      ],
+      "Greetings": [
+        "Greetings, dear patient friend of the page,",
+        "Good day, dear patient friend of the page,",
+        "To you, dear patient friend of the page,",
+        "Warm wishes, dear patient friend of the page,",
+        "Hello, dear patient friend of the page,",
+        "A friendly note for you, dear patient friend of the page,"
+      ],
+      "Openings": [
+        "Your \u0022{BookTitle}\u0022 has reached the Slowpost Reading Club.",
+        "I write from the Slowpost Reading Club after encountering \u0022{BookTitle}\u0022.",
+        "Here at the Slowpost Reading Club, your \u0022{BookTitle}\u0022 has prompted this letter.",
+        "A copy of \u0022{BookTitle}\u0022 recently joined the books at the Slowpost Reading Club.",
+        "I wanted to send a note about \u0022{BookTitle}\u0022 from the Slowpost Reading Club.",
+        "Our reading at the Slowpost Reading Club has lately included \u0022{BookTitle}\u0022."
+      ],
+      "MainParagraphs": [
+        "I have finished reading at last. Crossing each page takes time when one\u0027s entire household travels along on one\u0027s back.",
+        "Please excuse the late post. I paused on the envelope to admire a particularly fine dew drop.",
+        "My bookmark is a leaf. Reaching it can take the better part of an afternoon, so I choose its position carefully.",
+        "I have begun another reading session. Expect my next opinion sometime after the weather changes, though perhaps before the next acorn season.",
+        "The book is comfortably larger than my sitting room. This is not a complaint; it is excellent value.",
+        "I travel slowly, but appreciation need not arrive quickly to be sincere. Consider this a small, well-rested thank-you."
+      ],
+      "Closings": [
+        "Please accept the encouragement of everyone at the Slowpost Reading Club.",
+        "May your next writing day be a happy one. We wish you well at the Slowpost Reading Club.",
+        "There will be a welcome for future books here at the Slowpost Reading Club.",
+        "I leave you to your writing, with kind regards from the Slowpost Reading Club.",
+        "Do enjoy a little rest between pages. That is sound advice from the Slowpost Reading Club.",
+        "I hope this note from the Slowpost Reading Club brings a smile to your day."
+      ],
+      "SignOffs": [
+        "Slowly but sincerely,",
+        "Slowly but sincerely and with thanks,",
+        "Slowly but sincerely until next time,",
+        "Slowly but sincerely from your reader,",
+        "Slowly but sincerely with a friendly wave,",
+        "Slowly but sincerely and every good wish,"
+      ],
+      "Names": [
+        "Cedric Slowshell",
+        "Mabel Mossglide",
+        "Sir Gaston Dewtrail",
+        "Nora Littlewhorl",
+        "Bertie Leafcruise",
+        "Sylvia Shellington"
+      ]
+    },
+    "Unusual/TimeTraveller": {
+      "Subjects": [
+        "Post from the year 3026",
+        "A small matter at the year 3026",
+        "News of your readers at the year 3026",
+        "A curious note from the year 3026",
+        "Appreciation from the year 3026",
+        "An envelope via the year 3026"
+      ],
+      "Greetings": [
+        "Greetings, dear keeper of tomorrow\u0027s classics,",
+        "Good day, dear keeper of tomorrow\u0027s classics,",
+        "To you, dear keeper of tomorrow\u0027s classics,",
+        "Warm wishes, dear keeper of tomorrow\u0027s classics,",
+        "Hello, dear keeper of tomorrow\u0027s classics,",
+        "A friendly note for you, dear keeper of tomorrow\u0027s classics,"
+      ],
+      "Openings": [
+        "Your \u0022{BookTitle}\u0022 has reached the year 3026.",
+        "I write from the year 3026 after encountering \u0022{BookTitle}\u0022.",
+        "Here at the year 3026, your \u0022{BookTitle}\u0022 has prompted this letter.",
+        "A copy of \u0022{BookTitle}\u0022 recently joined the books at the year 3026.",
+        "I wanted to send a note about \u0022{BookTitle}\u0022 from the year 3026.",
+        "Our reading at the year 3026 has lately included \u0022{BookTitle}\u0022."
+      ],
+      "MainParagraphs": [
+        "Your books still circulate in 3026. I cannot disclose the sales figures: temporal etiquette forbids even modest spoilers.",
+        "My time machine has a book pocket. Its inventor called that unnecessary until our first century-long delay.",
+        "I meant to post this next Thursday, but the dial slipped. Please disregard any stamps that have not been invented yet.",
+        "A future library has a comfortable chair reserved for rereading. I cannot tell you which book I chose, but I can recommend the chair.",
+        "I brought a bookmark from tomorrow. It performs exactly like today\u0027s bookmarks, which is rather reassuring.",
+        "History contains many surprises. Fortunately, the pleasure of a quiet reading hour seems wonderfully persistent."
+      ],
+      "Closings": [
+        "Please accept the encouragement of everyone at the year 3026.",
+        "May your next writing day be a happy one. We wish you well at the year 3026.",
+        "There will be a welcome for future books here at the year 3026.",
+        "I leave you to your writing, with kind regards from the year 3026.",
+        "Do enjoy a little rest between pages. That is sound advice from the year 3026.",
+        "I hope this note from the year 3026 brings a smile to your day."
+      ],
+      "SignOffs": [
+        "Yours across the calendar,",
+        "Yours across the calendar and with thanks,",
+        "Yours across the calendar until next time,",
+        "Yours across the calendar from your reader,",
+        "Yours across the calendar with a friendly wave,",
+        "Yours across the calendar and every good wish,"
+      ],
+      "Names": [
+        "Professor Horatio Clockwell",
+        "Dr Ada Minutehand",
+        "Captain Tessa Tomorrow",
+        "Percival Pendulum",
+        "Mira Futurefern",
+        "Archivist Noll Laterby"
+      ]
+    },
+    "Unusual/WoodlandLibrarian": {
+      "Subjects": [
+        "Post from the Woodland Public Library",
+        "A small matter at the Woodland Public Library",
+        "News of your readers at the Woodland Public Library",
+        "A curious note from the Woodland Public Library",
+        "Appreciation from the Woodland Public Library",
+        "An envelope via the Woodland Public Library"
+      ],
+      "Greetings": [
+        "Greetings, esteemed cause of our waiting lists,",
+        "Good day, esteemed cause of our waiting lists,",
+        "To you, esteemed cause of our waiting lists,",
+        "Warm wishes, esteemed cause of our waiting lists,",
+        "Hello, esteemed cause of our waiting lists,",
+        "A friendly note for you, esteemed cause of our waiting lists,"
+      ],
+      "Openings": [
+        "Your \u0022{BookTitle}\u0022 has reached the Woodland Public Library.",
+        "I write from the Woodland Public Library after encountering \u0022{BookTitle}\u0022.",
+        "Here at the Woodland Public Library, your \u0022{BookTitle}\u0022 has prompted this letter.",
+        "A copy of \u0022{BookTitle}\u0022 recently joined the books at the Woodland Public Library.",
+        "I wanted to send a note about \u0022{BookTitle}\u0022 from the Woodland Public Library.",
+        "Our reading at the Woodland Public Library has lately included \u0022{BookTitle}\u0022."
+      ],
+      "MainParagraphs": [
+        "Readers keep asking for extra borrowing days. Our overdue-notice hedgehog requests more tea and a larger pencil.",
+        "The returns basket is suspiciously empty. I believe your readers have formed an informal society of reluctant returners.",
+        "We have had to introduce a waiting list for the waiting list. This is, in library terms, enthusiastic applause.",
+        "A squirrel tried to renew a book until autumn. I explained that acorn storage and library loans operate on different schedules.",
+        "Our reading nook is so popular that the cushions have requested shift work. We consider this a pleasant administrative problem.",
+        "Someone left a thank-you note inside the catalogue drawer. I am forwarding the sentiment rather than the drawer."
+      ],
+      "Closings": [
+        "Please accept the encouragement of everyone at the Woodland Public Library.",
+        "May your next writing day be a happy one. We wish you well at the Woodland Public Library.",
+        "There will be a welcome for future books here at the Woodland Public Library.",
+        "I leave you to your writing, with kind regards from the Woodland Public Library.",
+        "Do enjoy a little rest between pages. That is sound advice from the Woodland Public Library.",
+        "I hope this note from the Woodland Public Library brings a smile to your day."
+      ],
+      "SignOffs": [
+        "With administrative admiration,",
+        "With administrative admiration and with thanks,",
+        "With administrative admiration until next time,",
+        "With administrative admiration from your reader,",
+        "With administrative admiration with a friendly wave,",
+        "With administrative admiration and every good wish,"
+      ],
+      "Names": [
+        "Agnes Fernsworth",
+        "Librarian Bertie Beech",
+        "Miss Hazel Shelfwell",
+        "Archivist June Moss",
+        "Mr Alder Bookstamp",
+        "Deputy Librarian Pip Reed"
+      ]
+    }
+  },
+  "Genres": {
+    "Fantasy": {
+      "MedievalCorrespondent": 1,
+      "MysticalEnthusiast": 1,
+      "WhimsicalStoryteller": 1
+    },
+    "ScienceFiction": {
+      "EccentricScientist": 1,
+      "FuturisticSlang": 1,
+      "RoboticCorrespondent": 1
+    },
+    "Romance": {
+      "HopelessRomantic": 1,
+      "SentimentalReader": 1,
+      "CharmingAdmirer": 1
+    },
+    "Drama": {
+      "PhilosophicalReader": 1,
+      "TheatricalEnthusiast": 1,
+      "EmotionalCorrespondent": 1
+    },
+    "Mystery": {
+      "AmateurDetective": 1,
+      "CrypticCorrespondent": 1,
+      "AnalyticalReader": 1
+    },
+    "Poetry": {
+      "ArchaicEnglish": 1,
+      "RhymingVerse": 1,
+      "LiteraryProse": 1
+    },
+    "Adventure": {
+      "RuggedExplorer": 1,
+      "ExcitableAdventurer": 1,
+      "TravellingStoryteller": 1
+    }
+  }
+}

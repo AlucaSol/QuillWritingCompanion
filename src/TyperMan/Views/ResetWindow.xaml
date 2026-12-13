@@ -1,0 +1,12 @@
+<Window Icon="/TyperMan;component/Assets/Icons/Quill.ico" x:Class="TyperMan.Views.ResetWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Wipe all saved data" Width="380" SizeToContent="Height"
+ ResizeMode="NoResize" WindowStartupLocation="CenterScreen" Background="{StaticResource Paper}">
+ <StackPanel Margin="24">
+  <TextBlock Text="Wipe all saved data?" FontSize="20" FontWeight="SemiBold" Margin="0,0,0,14"/>
+  <TextBlock Text="All saved settings, manuscripts and writing statistics will be permanently deleted. This cannot be undone." TextWrapping="Wrap" Margin="0,0,0,20"/>
+  <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+   <Button Content="Cancel" IsCancel="True" Padding="12,7" Margin="0,0,8,0"/>
+   <Button Content="Wipe data and exit" Click="Confirm" Padding="12,7"/>
+  </StackPanel>
+ </StackPanel>
+</Window>

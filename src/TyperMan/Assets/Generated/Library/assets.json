@@ -1,0 +1,46 @@
+{
+  "bookshelf": {
+    "artworkId": "",
+    "resource": "Library/Bookshelf.png",
+    "width": 1254,
+    "height": 1254
+  },
+  "manuscript": {
+    "artworkId": "",
+    "resource": "Library/Manuscript.png",
+    "width": 246,
+    "height": 138
+  },
+  "books": [
+    {
+      "artworkId": "books/book1.png",
+      "resource": "Library/Book_4E286E05F1ECCC89.png",
+      "width": 192,
+      "height": 512
+    },
+    {
+      "artworkId": "books/book2.png",
+      "resource": "Library/Book_589B15A43E098E48.png",
+      "width": 165,
+      "height": 512
+    },
+    {
+      "artworkId": "books/book3.png",
+      "resource": "Library/Book_A6903EFAA5FE6FCE.png",
+      "width": 198,
+      "height": 512
+    },
+    {
+      "artworkId": "books/book4.png",
+      "resource": "Library/Book_CB2BC7DDEDE84EE8.png",
+      "width": 208,
+      "height": 512
+    },
+    {
+      "artworkId": "books/book5.png",
+      "resource": "Library/Book_217A9035832190A9.png",
+      "width": 170,
+      "height": 512
+    }
+  ]
+}
