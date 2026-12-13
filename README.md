@@ -1,4 +1,7 @@
-# TyperMan — Phase 3A
+# User friendly Quill page found here:
+[https://aluca.neocities.org/proj/quill.html](Quill Homepage)
+
+# Technical documentation — Phase 3A
 
 Phase 3A adds offline artwork import and embedded sprite playback without changing the manuscript gameplay below. Start with [Artwork/README.md](Artwork/README.md) for the VS Code tasks and configuration reference, and [SPRITE_SPEC.md](SPRITE_SPEC.md) for the external artwork-generation contract. Add PNG sheets only under Artwork/Character; then run **TyperMan: Import Artwork** and rebuild. The supplied Typing sheet is imported as two poses that alternate on recognised writing inputs. All supplied states use their embedded imported artwork; optional missing states retain fallbacks. See [ANIMATION_STATE_MACHINE.md](ANIMATION_STATE_MACHINE.md) for automatic behaviour and configuration.
 
@@ -6,7 +9,7 @@ A small Windows 11 writing companion built with C#, .NET 10 and WPF. Write along
 
 ## Run
 
-Double-click **`publish\win-x64\TyperMan.exe`**. No developer tools or separately installed .NET runtime are required. Tracking remains subject to the first-launch privacy notice; it is never enabled without consent.
+Double-click **`publish\win-x64\Quill-Writing-Companion-Vxxx.exe`**. No developer tools or separately installed .NET runtime are required. Tracking remains subject to the first-launch privacy notice; it is never enabled without consent.
 
 On the first Phase 2 launch, choose a suggested book title or enter your own, select one of seven genres, and click **Begin writing**. **Not now** leaves the app in unassigned-writing mode. The cog provides **New book** whenever no manuscript is active.
 
